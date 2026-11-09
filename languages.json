@@ -3,253 +3,253 @@
     "language": "Python",
     "repository_count": 232,
     "share_pct": 23.2,
-    "total_stars": 17251065
+    "total_stars": 17277277
   },
   {
     "language": "TypeScript",
-    "repository_count": 176,
-    "share_pct": 17.6,
-    "total_stars": 12907577
+    "repository_count": 175,
+    "share_pct": 17.5,
+    "total_stars": 12885290
   },
   {
     "language": "JavaScript",
     "repository_count": 103,
     "share_pct": 10.3,
-    "total_stars": 7043023
+    "total_stars": 7050665
   },
   {
     "language": "Unknown",
-    "repository_count": 80,
-    "share_pct": 8.0,
-    "total_stars": 6859346
+    "repository_count": 81,
+    "share_pct": 8.1,
+    "total_stars": 6897099
   },
   {
     "language": "Go",
     "repository_count": 75,
     "share_pct": 7.5,
-    "total_stars": 4421863
+    "total_stars": 4424258
   },
   {
     "language": "Rust",
-    "repository_count": 67,
-    "share_pct": 6.7,
-    "total_stars": 4262900
+    "repository_count": 68,
+    "share_pct": 6.8,
+    "total_stars": 4335935
   },
   {
     "language": "C++",
-    "repository_count": 43,
-    "share_pct": 4.3,
-    "total_stars": 2635399
+    "repository_count": 42,
+    "share_pct": 4.2,
+    "total_stars": 2570142
   },
   {
     "language": "Java",
     "repository_count": 34,
     "share_pct": 3.4,
-    "total_stars": 1784349
+    "total_stars": 1785134
   },
   {
     "language": "Jupyter Notebook",
     "repository_count": 24,
     "share_pct": 2.4,
-    "total_stars": 1524962
+    "total_stars": 1525913
   },
   {
     "language": "C",
     "repository_count": 20,
     "share_pct": 2.0,
-    "total_stars": 1408239
+    "total_stars": 1409310
   },
   {
     "language": "Shell",
     "repository_count": 20,
     "share_pct": 2.0,
-    "total_stars": 1958027
+    "total_stars": 1961148
   },
   {
     "language": "HTML",
     "repository_count": 12,
     "share_pct": 1.2,
-    "total_stars": 880274
+    "total_stars": 881090
   },
   {
     "language": "Kotlin",
     "repository_count": 11,
     "share_pct": 1.1,
-    "total_stars": 549703
+    "total_stars": 549927
   },
   {
     "language": "Ruby",
     "repository_count": 11,
     "share_pct": 1.1,
-    "total_stars": 509513
+    "total_stars": 509971
   },
   {
     "language": "Swift",
     "repository_count": 10,
     "share_pct": 1.0,
-    "total_stars": 534770
+    "total_stars": 535024
   },
   {
     "language": "CSS",
     "repository_count": 9,
     "share_pct": 0.9,
-    "total_stars": 465538
+    "total_stars": 466555
   },
   {
     "language": "C#",
     "repository_count": 8,
     "share_pct": 0.8,
-    "total_stars": 459879
+    "total_stars": 460104
   },
   {
     "language": "Dart",
     "repository_count": 6,
     "share_pct": 0.6,
-    "total_stars": 523032
+    "total_stars": 523735
   },
   {
     "language": "MDX",
     "repository_count": 6,
     "share_pct": 0.6,
-    "total_stars": 577095
+    "total_stars": 577462
   },
   {
     "language": "Markdown",
     "repository_count": 6,
     "share_pct": 0.6,
-    "total_stars": 1060527
+    "total_stars": 1061763
   },
   {
     "language": "Clojure",
     "repository_count": 4,
     "share_pct": 0.4,
-    "total_stars": 240105
+    "total_stars": 240179
   },
   {
     "language": "PHP",
     "repository_count": 4,
     "share_pct": 0.4,
-    "total_stars": 212852
+    "total_stars": 212946
   },
   {
     "language": "Vue",
     "repository_count": 4,
     "share_pct": 0.4,
-    "total_stars": 226206
+    "total_stars": 226209
   },
   {
     "language": "PowerShell",
     "repository_count": 3,
     "share_pct": 0.3,
-    "total_stars": 172110
+    "total_stars": 172360
   },
   {
     "language": "Vim Script",
     "repository_count": 3,
     "share_pct": 0.3,
-    "total_stars": 180475
+    "total_stars": 180494
   },
   {
     "language": "Zig",
     "repository_count": 3,
     "share_pct": 0.3,
-    "total_stars": 148733
+    "total_stars": 148869
   },
   {
     "language": "Astro",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 87706
+    "total_stars": 87718
   },
   {
     "language": "Batchfile",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 233958
+    "total_stars": 234211
   },
   {
     "language": "Dockerfile",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 171741
+    "total_stars": 171754
   },
   {
     "language": "Haskell",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 87154
+    "total_stars": 87176
   },
   {
     "language": "Makefile",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 96579
+    "total_stars": 96582
   },
   {
     "language": "Scala",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 118461
+    "total_stars": 118494
   },
   {
     "language": "Svelte",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 204020
+    "total_stars": 204161
   },
   {
     "language": "TeX",
     "repository_count": 2,
     "share_pct": 0.2,
-    "total_stars": 72155
+    "total_stars": 72158
   },
   {
     "language": "Assembly",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 76511
+    "total_stars": 76537
   },
   {
     "language": "Blade",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 85393
+    "total_stars": 85394
   },
   {
     "language": "Emacs Lisp",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 39811
+    "total_stars": 39813
   },
   {
     "language": "Fluent",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 34964
+    "total_stars": 35015
   },
   {
     "language": "Inno Setup",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 48153
+    "total_stars": 48168
   },
   {
     "language": "Julia",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 49244
+    "total_stars": 49248
   },
   {
     "language": "LLVM",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 41365
+    "total_stars": 41376
   },
   {
     "language": "Lua",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 44365
+    "total_stars": 44368
   },
   {
     "language": "Nunjucks",
@@ -261,6 +261,6 @@
     "language": "V",
     "repository_count": 1,
     "share_pct": 0.1,
-    "total_stars": 38089
+    "total_stars": 38093
   }
 ]
