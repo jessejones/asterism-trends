@@ -2,7 +2,7 @@
 
 Daily rankings and growth signals for GitHub's most-starred public, non-archived, non-fork repositories.
 
-**Top 1,000 public leaderboard** · **70,862,432 stars represented** · **Observed 2026-11-16**
+**Top 1,000 public leaderboard** · **70,933,580 stars represented** · **Observed 2026-11-17**
 
 [Top 1,000](TOP_1000.md) · [Trending](TRENDING.md) · [JSON](latest.json) · [CSV](latest.csv)
 
@@ -12,31 +12,31 @@ Top 25 by total stars. See [TOP_1000.md](TOP_1000.md) for the public top 1,000.
 
 | Rank | Repository | Stars | Δ 1d | Δ 7d | Δ 30d |
 |---:|---|---:|---:|---:|---:|
-| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 563,122 | +394 | +1,809 | +9,143 |
-| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 537,910 | +602 | +3,743 | +17,666 |
-| 3 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 499,558 | +339 | +2,001 | +9,929 |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | 463,738 | +2,466 | +17,328 | +164,391 |
-| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459,212 | +44 | +391 | +1,952 |
-| 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 401,691 | +61 | +311 | +2,401 |
-| 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 394,589 | +79 | +344 | +2,337 |
-| 8 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 378,080 | +136 | +640 | +3,574 |
-| 9 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372,159 | +98 | +503 | +2,527 |
-| 10 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364,436 | +42 | +291 | +1,861 |
-| 11 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 337,652 | +350 | +2,225 | +10,139 |
-| 12 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 335,194 | +267 | +1,633 | +7,092 |
-| 13 | [mattpocock/skills](https://github.com/mattpocock/skills) | 325,838 | +943 | +6,310 | +31,291 |
-| 14 | [obra/superpowers](https://github.com/obra/superpowers) | 318,608 | +676 | +3,566 | +17,638 |
-| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 304,452 | +832 | +4,327 | +22,503 |
-| 16 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289,850 | +68 | +430 | +2,847 |
-| 17 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 282,279 | +778 | +5,003 | +30,608 |
-| 18 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 277,229 | -4 | +0 | +83 |
-| 19 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 263,867 | +296 | +1,853 | +9,308 |
-| 20 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 258,965 | +281 | +1,814 | +8,189 |
-| 21 | [torvalds/linux](https://github.com/torvalds/linux) | 255,875 | +129 | +879 | +3,643 |
-| 22 | [react/react](https://github.com/react/react) | 252,660 | +33 | +216 | +1,464 |
-| 23 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 233,689 | +335 | +2,411 | +13,205 |
-| 24 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 227,267 | +275 | +1,638 | +12,668 |
-| 25 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226,172 | +36 | +190 | +837 |
+| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 563,387 | +265 | +1,852 | +9,156 |
+| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 538,398 | +488 | +3,706 | +17,653 |
+| 3 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 499,805 | +247 | +1,953 | +9,868 |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | 465,872 | +2,134 | +16,650 | +150,248 |
+| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459,259 | +47 | +354 | +1,868 |
+| 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 401,765 | +74 | +323 | +2,343 |
+| 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 394,648 | +59 | +349 | +2,310 |
+| 8 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 378,244 | +164 | +690 | +3,638 |
+| 9 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372,231 | +72 | +495 | +2,489 |
+| 10 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364,477 | +41 | +295 | +1,695 |
+| 11 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 337,986 | +334 | +2,265 | +10,116 |
+| 12 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 335,427 | +233 | +1,650 | +7,086 |
+| 13 | [mattpocock/skills](https://github.com/mattpocock/skills) | 326,605 | +767 | +6,017 | +30,925 |
+| 14 | [obra/superpowers](https://github.com/obra/superpowers) | 319,146 | +538 | +3,595 | +17,701 |
+| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 305,248 | +796 | +4,618 | +22,279 |
+| 16 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289,929 | +79 | +453 | +2,806 |
+| 17 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 282,906 | +627 | +4,827 | +30,141 |
+| 18 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 277,241 | +12 | +9 | +85 |
+| 19 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 264,153 | +286 | +1,803 | +9,332 |
+| 20 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 259,233 | +268 | +1,864 | +8,162 |
+| 21 | [torvalds/linux](https://github.com/torvalds/linux) | 256,231 | +356 | +1,100 | +3,874 |
+| 22 | [react/react](https://github.com/react/react) | 252,922 | +262 | +443 | +1,669 |
+| 23 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 233,958 | +269 | +2,205 | +13,126 |
+| 24 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 227,524 | +257 | +1,677 | +11,551 |
+| 25 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226,196 | +24 | +206 | +827 |
 
 ## Trending
 
@@ -44,31 +44,31 @@ Biggest 1-day absolute star gains within the public top 1,000. This ranking is i
 
 | Trend | Repository | Star rank | Stars | Δ 1d | 7d/day | 30d/day |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 4 | 463,738 | +2,466 | +2,475.43 | +5,479.70 |
-| 2 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 247 | 77,215 | +1,675 | +1,416.14 | +1,884.00 |
-| 3 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 363 | 62,580 | +1,365 | +1,252.86 | +1,151.10 |
-| 4 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 979 | 34,620 | +1,110 | +1,482.43 | - |
-| 5 | [stablyai/orca](https://github.com/stablyai/orca) | 92 | 126,634 | +1,106 | +912.57 | +1,059.60 |
-| 6 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 478 | 52,835 | +1,022 | +445.57 | +177.03 |
-| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | 13 | 325,838 | +943 | +901.43 | +1,043.03 |
-| 8 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 420 | 57,592 | +867 | +367.71 | +129.67 |
-| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 15 | 304,452 | +832 | +618.14 | +750.10 |
-| 10 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 114 | 113,055 | +808 | +909.29 | +623.80 |
-| 11 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 110 | 116,762 | +796 | +615.29 | +617.30 |
-| 12 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 40 | 192,038 | +779 | +642.00 | +883.80 |
-| 13 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 17 | 282,279 | +778 | +714.71 | +1,020.27 |
-| 14 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 274 | 73,753 | +764 | +845.29 | +1,443.90 |
-| 15 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 67 | 148,923 | +738 | +569.86 | +715.10 |
-| 16 | [anthropics/skills](https://github.com/anthropics/skills) | 35 | 195,902 | +734 | +745.86 | +473.70 |
-| 17 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 121 | 111,278 | +722 | +646.57 | +969.60 |
-| 18 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 119 | 111,830 | +704 | +839.43 | +1,320.67 |
-| 19 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 439 | 56,004 | +685 | +621.29 | +858.27 |
-| 20 | [obra/superpowers](https://github.com/obra/superpowers) | 14 | 318,608 | +676 | +509.43 | +587.93 |
-| 21 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 471 | 53,404 | +668 | +537.00 | +566.80 |
-| 22 | [yetone/magpie](https://github.com/yetone/magpie) | 861 | 37,525 | +661 | +636.86 | +763.47 |
-| 23 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 2 | 537,910 | +602 | +534.71 | +588.87 |
-| 24 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 198 | 85,135 | +531 | +510.43 | +650.43 |
-| 25 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 64 | 150,347 | +518 | +434.29 | +454.20 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 4 | 465,872 | +2,134 | +2,378.57 | +5,008.27 |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 354 | 63,868 | +1,288 | +1,219.86 | +1,188.07 |
+| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 240 | 78,449 | +1,234 | +1,410.00 | +1,820.03 |
+| 4 | [stablyai/orca](https://github.com/stablyai/orca) | 91 | 127,637 | +1,003 | +917.00 | +1,055.13 |
+| 5 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 944 | 35,558 | +938 | +1,391.43 | - |
+| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 272 | 74,607 | +854 | +822.29 | +1,456.20 |
+| 7 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 118 | 112,665 | +835 | +811.29 | +1,279.70 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 110 | 117,565 | +803 | +668.57 | +630.03 |
+| 9 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 307 | 68,811 | +802 | +228.86 | +139.47 |
+| 10 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 423 | 57,561 | +796 | +140.86 | +101.50 |
+| 11 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 15 | 305,248 | +796 | +659.71 | +742.63 |
+| 12 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 40 | 192,830 | +792 | +656.57 | +873.27 |
+| 13 | [mattpocock/skills](https://github.com/mattpocock/skills) | 13 | 326,605 | +767 | +859.57 | +1,030.83 |
+| 14 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 471 | 53,578 | +743 | +542.43 | +200.33 |
+| 15 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 119 | 112,016 | +738 | +661.29 | +982.27 |
+| 16 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 435 | 56,726 | +722 | +619.14 | +880.67 |
+| 17 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | 710 | 41,455 | +693 | +177.71 | +191.47 |
+| 18 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 195 | 85,818 | +683 | +525.57 | +648.77 |
+| 19 | [anthropics/skills](https://github.com/anthropics/skills) | 35 | 196,584 | +682 | +656.00 | +489.53 |
+| 20 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 187 | 89,508 | +633 | +117.00 | +36.83 |
+| 21 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 17 | 282,906 | +627 | +689.57 | +1,004.70 |
+| 22 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 114 | 113,679 | +624 | +728.71 | +642.43 |
+| 23 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 67 | 149,518 | +595 | +577.43 | +715.17 |
+| 24 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 464 | 53,943 | +539 | +548.43 | +569.63 |
+| 25 | [obra/superpowers](https://github.com/obra/superpowers) | 14 | 319,146 | +538 | +513.57 | +590.03 |
 
 See [TRENDING.md](TRENDING.md) for the public trending leaderboard.
 
@@ -76,31 +76,31 @@ See [TRENDING.md](TRENDING.md) for the public trending leaderboard.
 
 | Language | Repositories | Share | Stars |
 |---|---:|---:|---:|
-| Python | 232 | 23.20% | 17,392,703 |
-| TypeScript | 175 | 17.50% | 12,981,248 |
-| JavaScript | 104 | 10.40% | 7,131,249 |
-| Unknown | 79 | 7.90% | 6,833,579 |
-| Go | 76 | 7.60% | 4,475,913 |
-| Rust | 69 | 6.90% | 4,399,981 |
-| C++ | 42 | 4.20% | 2,580,091 |
-| Java | 32 | 3.20% | 1,720,639 |
-| Jupyter Notebook | 24 | 2.40% | 1,530,445 |
-| Shell | 21 | 2.10% | 2,030,126 |
+| Python | 232 | 23.20% | 17,412,329 |
+| TypeScript | 176 | 17.60% | 13,155,163 |
+| JavaScript | 104 | 10.40% | 7,140,324 |
+| Unknown | 79 | 7.90% | 6,836,519 |
+| Go | 76 | 7.60% | 4,480,118 |
+| Rust | 68 | 6.80% | 4,246,948 |
+| C++ | 42 | 4.20% | 2,581,931 |
+| Java | 32 | 3.20% | 1,721,446 |
+| Jupyter Notebook | 24 | 2.40% | 1,531,154 |
+| Shell | 21 | 2.10% | 2,032,597 |
 
 ## Most represented owners
 
 | Owner | Type | Repositories | Stars |
 |---|---|---:|---:|
-| [microsoft](https://github.com/microsoft) | Organization | 20 | 1,720,439 |
-| [anthropics](https://github.com/anthropics) | Organization | 7 | 571,094 |
-| [google](https://github.com/google) | Organization | 7 | 310,537 |
-| [openai](https://github.com/openai) | Organization | 5 | 395,312 |
-| [apache](https://github.com/apache) | Organization | 5 | 276,875 |
-| [HKUDS](https://github.com/HKUDS) | Organization | 5 | 247,760 |
-| [deepseek-ai](https://github.com/deepseek-ai) | Organization | 4 | 519,068 |
-| [github](https://github.com/github) | Organization | 4 | 402,118 |
-| [TheAlgorithms](https://github.com/TheAlgorithms) | Organization | 4 | 362,597 |
-| [huggingface](https://github.com/huggingface) | Organization | 4 | 276,297 |
+| [microsoft](https://github.com/microsoft) | Organization | 20 | 1,721,598 |
+| [anthropics](https://github.com/anthropics) | Organization | 7 | 572,241 |
+| [google](https://github.com/google) | Organization | 7 | 310,572 |
+| [openai](https://github.com/openai) | Organization | 5 | 395,779 |
+| [apache](https://github.com/apache) | Organization | 5 | 276,920 |
+| [HKUDS](https://github.com/HKUDS) | Organization | 5 | 248,390 |
+| [deepseek-ai](https://github.com/deepseek-ai) | Organization | 4 | 519,741 |
+| [github](https://github.com/github) | Organization | 4 | 402,394 |
+| [TheAlgorithms](https://github.com/TheAlgorithms) | Organization | 4 | 362,631 |
+| [huggingface](https://github.com/huggingface) | Organization | 4 | 276,649 |
 
 ## Data files
 
