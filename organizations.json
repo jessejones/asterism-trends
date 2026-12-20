@@ -3,283 +3,283 @@
     "owner": "microsoft",
     "owner_type": "Organization",
     "repository_count": 18,
-    "total_stars": 1647943
+    "total_stars": 1648633
   },
   {
     "owner": "anthropics",
     "owner_type": "Organization",
     "repository_count": 7,
-    "total_stars": 597465
+    "total_stars": 598174
   },
   {
     "owner": "google",
     "owner_type": "Organization",
     "repository_count": 7,
-    "total_stars": 311581
-  },
-  {
-    "owner": "openai",
-    "owner_type": "Organization",
-    "repository_count": 5,
-    "total_stars": 403554
+    "total_stars": 311608
   },
   {
     "owner": "apache",
     "owner_type": "Organization",
     "repository_count": 5,
-    "total_stars": 278379
+    "total_stars": 278412
   },
   {
     "owner": "HKUDS",
     "owner_type": "Organization",
     "repository_count": 5,
-    "total_stars": 275476
+    "total_stars": 276422
   },
   {
     "owner": "deepseek-ai",
     "owner_type": "Organization",
     "repository_count": 4,
-    "total_stars": 534838
+    "total_stars": 535231
   },
   {
     "owner": "github",
     "owner_type": "Organization",
     "repository_count": 4,
-    "total_stars": 410453
+    "total_stars": 410605
+  },
+  {
+    "owner": "openai",
+    "owner_type": "Organization",
+    "repository_count": 4,
+    "total_stars": 369094
   },
   {
     "owner": "huggingface",
     "owner_type": "Organization",
     "repository_count": 4,
-    "total_stars": 279255
+    "total_stars": 279356
   },
   {
     "owner": "FuelLabs",
     "owner_type": "Organization",
     "repository_count": 4,
-    "total_stars": 203733
+    "total_stars": 203727
   },
   {
     "owner": "react",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 481873
+    "total_stars": 481888
   },
   {
     "owner": "vuejs",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 339293
+    "total_stars": 339317
   },
   {
     "owner": "TheAlgorithms",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 329430
+    "total_stars": 329471
   },
   {
     "owner": "VoltAgent",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 235303
+    "total_stars": 235761
   },
   {
     "owner": "karpathy",
     "owner_type": "User",
     "repository_count": 3,
-    "total_stars": 229737
+    "total_stars": 229823
   },
   {
     "owner": "storytold",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 183208
+    "total_stars": 183617
   },
   {
     "owner": "vercel-labs",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 136906
+    "total_stars": 137122
   },
   {
     "owner": "facebookresearch",
     "owner_type": "Organization",
     "repository_count": 3,
-    "total_stars": 132450
+    "total_stars": 132458
   },
   {
     "owner": "sindresorhus",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 622935
+    "total_stars": 623489
   },
   {
     "owner": "freeCodeCamp",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 500113
+    "total_stars": 500158
   },
   {
     "owner": "nilbuild",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 423117
+    "total_stars": 423180
   },
   {
     "owner": "multica-ai",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 302978
+    "total_stars": 303191
   },
   {
     "owner": "tensorflow",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 277881
+    "total_stars": 277895
   },
   {
     "owner": "langchain-ai",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 197460
+    "total_stars": 197536
   },
   {
     "owner": "ggml-org",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 196103
+    "total_stars": 196239
   },
   {
     "owner": "ruvnet",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 192503
+    "total_stars": 192641
   },
   {
     "owner": "2dust",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 191274
+    "total_stars": 191407
   },
   {
     "owner": "yangshun",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 188011
+    "total_stars": 188042
   },
   {
     "owner": "rust-lang",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 186860
+    "total_stars": 186941
   },
   {
     "owner": "airbnb",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 183819
+    "total_stars": 183811
   },
   {
     "owner": "justjavac",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 170976
+    "total_stars": 170978
   },
   {
     "owner": "jaywcjlove",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 158734
+    "total_stars": 158788
   },
   {
     "owner": "fastapi",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 152049
+    "total_stars": 152094
   },
   {
     "owner": "astral-sh",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 145518
+    "total_stars": 145599
   },
   {
     "owner": "tw93",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 143062
+    "total_stars": 143168
   },
   {
     "owner": "spring-projects",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 142370
+    "total_stars": 142387
   },
   {
     "owner": "ant-design",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 139700
+    "total_stars": 139711
   },
   {
     "owner": "jesseduffield",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 138162
+    "total_stars": 138200
   },
   {
     "owner": "666ghj",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 131332
+    "total_stars": 131396
   },
   {
     "owner": "FoundationAgents",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 130925
+    "total_stars": 130939
   },
   {
     "owner": "Asabeneh",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 128040
+    "total_stars": 128101
   },
   {
     "owner": "datawhalechina",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 125594
+    "total_stars": 125641
   },
   {
     "owner": "ultralytics",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 122762
+    "total_stars": 122783
   },
   {
     "owner": "laravel",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 120967
+    "total_stars": 120976
   },
   {
     "owner": "junegunn",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 120753
+    "total_stars": 120776
   },
   {
     "owner": "pathwaycom",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 120434
+    "total_stars": 120420
   },
   {
     "owner": "danielmiessler",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 120382
+    "total_stars": 120411
   },
   {
     "owner": "h5bp",
@@ -291,409 +291,409 @@
     "owner": "kelseyhightower",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 117305
+    "total_stars": 117316
   },
   {
     "owner": "doocs",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 116017
+    "total_stars": 116018
   },
   {
     "owner": "typicode",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 111171
+    "total_stars": 111174
   },
   {
     "owner": "bradtraversy",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 108235
+    "total_stars": 108244
   },
   {
     "owner": "sharkdp",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 107317
+    "total_stars": 107356
   },
   {
     "owner": "meta",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 103668
+    "total_stars": 103754
   },
   {
     "owner": "alibaba",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 97315
+    "total_stars": 97346
   },
   {
     "owner": "psf",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 97216
+    "total_stars": 97256
   },
   {
     "owner": "shadowsocks",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 96346
+    "total_stars": 96345
   },
   {
     "owner": "Textualize",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 96030
+    "total_stars": 96054
   },
   {
     "owner": "lysine-dev",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 91079
+    "total_stars": 91083
   },
   {
     "owner": "hashicorp",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 87168
+    "total_stars": 87176
   },
   {
     "owner": "xai-org",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 87125
+    "total_stars": 87138
   },
   {
     "owner": "docker",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 86235
+    "total_stars": 86265
   },
   {
     "owner": "Kong",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 84731
+    "total_stars": 84737
   },
   {
     "owner": "ashishpatel26",
     "owner_type": "User",
     "repository_count": 2,
-    "total_stars": 79532
+    "total_stars": 79550
   },
   {
     "owner": "OpenBMB",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 79298
+    "total_stars": 79331
   },
   {
     "owner": "google-research",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 76345
+    "total_stars": 76385
   },
   {
     "owner": "agentscope-ai",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 76314
+    "total_stars": 76360
   },
   {
     "owner": "inkonchain",
     "owner_type": "Organization",
     "repository_count": 2,
-    "total_stars": 72698
+    "total_stars": 72694
   },
   {
     "owner": "codecrafters-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 570007
+    "total_stars": 570128
   },
   {
     "owner": "public-apis",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 505480
+    "total_stars": 505617
   },
   {
     "owner": "morluto",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 504512
+    "total_stars": 505339
   },
   {
     "owner": "EbookFoundation",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 403981
+    "total_stars": 404020
   },
   {
     "owner": "openclaw",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 396442
+    "total_stars": 396515
   },
   {
     "owner": "donnemartin",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 380781
+    "total_stars": 380869
   },
   {
     "owner": "jwasham",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 365867
+    "total_stars": 365895
   },
   {
     "owner": "mattpocock",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 352701
+    "total_stars": 353576
   },
   {
     "owner": "awesome-selfhosted",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 347674
+    "total_stars": 348039
   },
   {
     "owner": "vinta",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 340994
+    "total_stars": 341246
   },
   {
     "owner": "obra",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 340727
+    "total_stars": 341157
   },
   {
     "owner": "affaan-m",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 324937
+    "total_stars": 325524
   },
   {
     "owner": "practical-tutorials",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 291845
+    "total_stars": 291905
   },
   {
     "owner": "996icu",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 277207
+    "total_stars": 277202
   },
   {
     "owner": "NousResearch",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 274446
+    "total_stars": 274752
   },
   {
     "owner": "trimstray",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 267160
+    "total_stars": 267434
   },
   {
     "owner": "torvalds",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 257277
+    "total_stars": 257365
   },
   {
     "owner": "anomalyco",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 234425
+    "total_stars": 234690
   },
   {
     "owner": "firecrawl",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 221886
-  },
-  {
-    "owner": "yt-dlp",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 216716
+    "total_stars": 222204
   },
   {
     "owner": "DietrichGebert",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 216381
+    "total_stars": 217001
+  },
+  {
+    "owner": "yt-dlp",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 216984
   },
   {
     "owner": "n8n-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 214656
+    "total_stars": 214754
   },
   {
     "owner": "ossu",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 213736
+    "total_stars": 213774
   },
   {
     "owner": "DigitalPlatDev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 211717
+    "total_stars": 211854
   },
   {
     "owner": "massgravel",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 203881
+    "total_stars": 203994
   },
   {
     "owner": "avelino",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 200454
-  },
-  {
-    "owner": "trekhleb",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 196762
-  },
-  {
-    "owner": "521xueweihan",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 196387
+    "total_stars": 200684
   },
   {
     "owner": "stablyai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 195939
+    "total_stars": 198234
+  },
+  {
+    "owner": "trekhleb",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 196760
+  },
+  {
+    "owner": "521xueweihan",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 196642
   },
   {
     "owner": "ultraworkers",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 194299
+    "total_stars": 194265
   },
   {
     "owner": "ohmyzsh",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 191385
+    "total_stars": 191414
   },
   {
     "owner": "ollama",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 190717
+    "total_stars": 190837
   },
   {
     "owner": "Significant-Gravitas",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 188616
+    "total_stars": 188644
   },
   {
     "owner": "jackfrued",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 188224
+    "total_stars": 188225
   },
   {
     "owner": "CyC2018",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 186717
+    "total_stars": 186719
   },
   {
     "owner": "getify",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 184826
+    "total_stars": 184821
   },
   {
     "owner": "flutter",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 181722
+    "total_stars": 181738
   },
   {
     "owner": "f",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 180363
+    "total_stars": 180419
   },
   {
     "owner": "msitarzewski",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 176894
+    "total_stars": 177016
   },
   {
     "owner": "twbs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 175220
+    "total_stars": 175219
   },
   {
     "owner": "clash-verge-rev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 165923
+    "total_stars": 166152
   },
   {
     "owner": "nextlevelbuilder",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 165571
+    "total_stars": 165923
   },
   {
     "owner": "AUTOMATIC1111",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 165428
+    "total_stars": 165430
   },
   {
     "owner": "langgenius",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 163342
-  },
-  {
-    "owner": "jlevy",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 162961
+    "total_stars": 163391
   },
   {
     "owner": "Graphify-Labs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 162660
+    "total_stars": 163057
+  },
+  {
+    "owner": "jlevy",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 162960
   },
   {
     "owner": "farion1231",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 162545
+    "total_stars": 162726
   },
   {
     "owner": "open-webui",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 161493
+    "total_stars": 161577
   },
   {
     "owner": "Snailclimb",
@@ -705,85 +705,85 @@
     "owner": "Genymobile",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 158569
+    "total_stars": 158651
   },
   {
     "owner": "langflow-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 157384
+    "total_stars": 157392
   },
   {
     "owner": "Comfy-Org",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 152026
+    "total_stars": 152174
   },
   {
     "owner": "harry0703",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 149782
+    "total_stars": 149965
   },
   {
     "owner": "Shubhamsaboo",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 148561
+    "total_stars": 148651
   },
   {
     "owner": "iptv-org",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 147151
+    "total_stars": 147226
   },
   {
     "owner": "ripienaar",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 145990
+    "total_stars": 146120
   },
   {
     "owner": "x1xhlol",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 145229
+    "total_stars": 145241
   },
   {
     "owner": "garrytan",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 144952
+    "total_stars": 145083
   },
   {
     "owner": "vercel",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 144064
+    "total_stars": 144076
   },
   {
     "owner": "ytdl-org",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 141805
+    "total_stars": 141818
   },
   {
     "owner": "golang",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 138368
+    "total_stars": 138387
   },
   {
     "owner": "excalidraw",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 137679
+    "total_stars": 137717
   },
   {
     "owner": "rustdesk",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 136361
+    "total_stars": 136528
   },
   {
     "owner": "labuladong",
@@ -795,415 +795,415 @@
     "owner": "krahets",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 133359
+    "total_stars": 133420
   },
   {
     "owner": "Leonxlnx",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 131243
+    "total_stars": 131555
   },
   {
     "owner": "shadcn-ui",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 131028
+    "total_stars": 131096
   },
   {
     "owner": "debpalash",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 130174
+    "total_stars": 130912
   },
   {
     "owner": "Chalarangelo",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 129784
-  },
-  {
-    "owner": "Hack-with-Github",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 128636
+    "total_stars": 129790
   },
   {
     "owner": "pbakaus",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 128382
+    "total_stars": 128753
   },
   {
-    "owner": "kubernetes",
+    "owner": "Hack-with-Github",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 127813
+    "total_stars": 128721
   },
   {
     "owner": "earendil-works",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 127744
+    "total_stars": 127852
+  },
+  {
+    "owner": "kubernetes",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 127842
   },
   {
     "owner": "JuliusBrussee",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 127590
+    "total_stars": 127782
   },
   {
     "owner": "TauricResearch",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 126756
+    "total_stars": 126853
   },
   {
     "owner": "addyosmani",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 125728
+    "total_stars": 125872
   },
   {
     "owner": "electron",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 124416
+    "total_stars": 124428
   },
   {
     "owner": "browser-use",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 123896
+    "total_stars": 123958
   },
   {
     "owner": "sherlock-project",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 123458
+    "total_stars": 123623
   },
   {
     "owner": "thedotmack",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 123419
+    "total_stars": 123545
   },
   {
     "owner": "paperclipai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 123042
-  },
-  {
-    "owner": "nodejs",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 122615
-  },
-  {
-    "owner": "godotengine",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 122479
-  },
-  {
-    "owner": "Panniantong",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 122122
+    "total_stars": 123229
   },
   {
     "owner": "immich-app",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 122044
+    "total_stars": 122690
+  },
+  {
+    "owner": "nodejs",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 122634
+  },
+  {
+    "owner": "godotengine",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 122533
+  },
+  {
+    "owner": "Panniantong",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 122398
   },
   {
     "owner": "mrdoob",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 121686
+    "total_stars": 121781
   },
   {
     "owner": "supabase",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 116176
+    "total_stars": 116228
   },
   {
     "owner": "d3",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 114163
+    "total_stars": 114168
   },
   {
     "owner": "tauri-apps",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 113867
+    "total_stars": 113903
   },
   {
     "owner": "nexu-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 112794
-  },
-  {
-    "owner": "papers-we-love",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 112535
+    "total_stars": 112884
   },
   {
     "owner": "tt-a1i",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 112291
+    "total_stars": 112614
+  },
+  {
+    "owner": "papers-we-love",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 112574
   },
   {
     "owner": "fatedier",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 111201
-  },
-  {
-    "owner": "ruanyf",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 110557
+    "total_stars": 111210
   },
   {
     "owner": "heygen-com",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 110424
+    "total_stars": 110847
+  },
+  {
+    "owner": "ruanyf",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 110686
   },
   {
     "owner": "rasbt",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 110193
+    "total_stars": 110246
   },
   {
     "owner": "google-gemini",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 110081
+    "total_stars": 110132
   },
   {
     "owner": "D4Vinci",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 109929
+    "total_stars": 110035
   },
   {
     "owner": "axios",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 109515
+    "total_stars": 109529
   },
   {
     "owner": "denoland",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 109143
-  },
-  {
-    "owner": "pytorch",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 106169
-  },
-  {
-    "owner": "goldbergyoni",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 105814
+    "total_stars": 109142
   },
   {
     "owner": "pingdotgg",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 105426
+    "total_stars": 106286
   },
   {
-    "owner": "Anduin2017",
+    "owner": "pytorch",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 106200
+  },
+  {
+    "owner": "goldbergyoni",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 104936
+    "total_stars": 105820
   },
   {
     "owner": "localsend",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 104873
+    "total_stars": 105084
+  },
+  {
+    "owner": "Anduin2017",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 104952
   },
   {
     "owner": "neovim",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 104465
+    "total_stars": 104493
   },
   {
     "owner": "NationalSecurityAgency",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 103443
+    "total_stars": 103537
   },
   {
     "owner": "angular",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 101615
+    "total_stars": 101612
   },
   {
     "owner": "OpenCut-app",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 100712
+    "total_stars": 100753
   },
   {
     "owner": "mtdvio",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 100708
+    "total_stars": 100710
   },
   {
     "owner": "Ebony-Vinyl",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 99885
+    "total_stars": 100221
   },
   {
     "owner": "hacksider",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 99663
+    "total_stars": 99738
   },
   {
     "owner": "mui",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 99514
+    "total_stars": 99513
   },
   {
     "owner": "punkpeye",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 99368
+    "total_stars": 99397
   },
   {
     "owner": "Stirling-Tools",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 99213
+    "total_stars": 99300
   },
   {
     "owner": "tailwindlabs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 99202
+    "total_stars": 99217
   },
   {
     "owner": "vllm-project",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 99140
+    "total_stars": 99185
   },
   {
     "owner": "florinpop17",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 98943
+    "total_stars": 98950
   },
   {
     "owner": "nvbn",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 98290
+    "total_stars": 98296
   },
   {
     "owner": "3b1b",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 97910
+    "total_stars": 97948
   },
   {
     "owner": "oven-sh",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 97404
+    "total_stars": 97457
   },
   {
     "owner": "zed-industries",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 97230
+    "total_stars": 97297
   },
   {
     "owner": "KnowifyLab",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 97023
+    "total_stars": 97134
   },
   {
     "owner": "odysseus-dev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 96483
+    "total_stars": 96493
   },
   {
     "owner": "nvm-sh",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 96472
+    "total_stars": 96486
   },
   {
     "owner": "puppeteer",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 95973
+    "total_stars": 95977
   },
   {
     "owner": "OpenHands",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 95874
-  },
-  {
-    "owner": "louislam",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 95722
-  },
-  {
-    "owner": "infiniflow",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 95697
+    "total_stars": 95929
   },
   {
     "owner": "koala73",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 95677
+    "total_stars": 95841
   },
   {
-    "owner": "iluwatar",
+    "owner": "louislam",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 94981
+    "total_stars": 95752
+  },
+  {
+    "owner": "infiniflow",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 95724
   },
   {
     "owner": "cheaper-inference",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 94980
+    "total_stars": 95190
+  },
+  {
+    "owner": "iluwatar",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 94987
   },
   {
     "owner": "PaddlePaddle",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 94687
+    "total_stars": 94724
   },
   {
     "owner": "ryanmcdermott",
@@ -1212,748 +1212,748 @@
     "total_stars": 94666
   },
   {
-    "owner": "modelcontextprotocol",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 93016
-  },
-  {
     "owner": "home-assistant",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 93012
+    "total_stars": 93036
+  },
+  {
+    "owner": "modelcontextprotocol",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 93028
   },
   {
     "owner": "MunGell",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 92630
+    "total_stars": 92666
   },
   {
     "owner": "bitcoin",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 92494
+    "total_stars": 92504
   },
   {
     "owner": "opencv",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 92109
+    "total_stars": 92112
   },
   {
     "owner": "storybookjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 92001
+    "total_stars": 92007
   },
   {
     "owner": "syncthing",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 91842
+    "total_stars": 91899
   },
   {
     "owner": "ByteByteGoHq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 91828
+    "total_stars": 91842
   },
   {
     "owner": "mermaid-js",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 91591
+    "total_stars": 91598
   },
   {
     "owner": "gohugoio",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 90775
+    "total_stars": 90783
   },
   {
     "owner": "rtk-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 90374
+    "total_stars": 90468
   },
   {
     "owner": "sveltejs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 90260
+    "total_stars": 90282
   },
   {
     "owner": "django",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 90224
+    "total_stars": 90256
   },
   {
     "owner": "PanJiaChen",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 90038
-  },
-  {
-    "owner": "gin-gonic",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 89746
+    "total_stars": 90036
   },
   {
     "owner": "OpenMontageInc",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 89661
+    "total_stars": 89926
+  },
+  {
+    "owner": "gin-gonic",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 89762
   },
   {
     "owner": "career-ops-hq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 89462
+    "total_stars": 89631
   },
   {
     "owner": "unclecode",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 89181
-  },
-  {
-    "owner": "ChatGPTNextWeb",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 88975
+    "total_stars": 89223
   },
   {
     "owner": "cloudflare",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 88937
+    "total_stars": 89136
+  },
+  {
+    "owner": "ChatGPTNextWeb",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 88980
   },
   {
     "owner": "bregman-arie",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 87189
+    "total_stars": 87192
   },
   {
     "owner": "lobehub",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 86777
+    "total_stars": 86793
   },
   {
     "owner": "bytedance",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 86622
-  },
-  {
-    "owner": "TapXWorld",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 86002
-  },
-  {
-    "owner": "mlabonne",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 85839
+    "total_stars": 86642
   },
   {
     "owner": "mvanhorn",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 85811
+    "total_stars": 86060
+  },
+  {
+    "owner": "TapXWorld",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 86022
+  },
+  {
+    "owner": "mlabonne",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 85861
   },
   {
     "owner": "hugohe3",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 85618
+    "total_stars": 85792
   },
   {
     "owner": "opendatalab",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 85433
+    "total_stars": 85463
   },
   {
     "owner": "Developer-Y",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 85211
+    "total_stars": 85215
   },
   {
     "owner": "fighting41love",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 85129
+    "total_stars": 85144
   },
   {
     "owner": "macrozheng",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 85115
+    "total_stars": 85118
   },
   {
     "owner": "unslothai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 84686
+    "total_stars": 84755
   },
   {
     "owner": "vitejs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 84551
+    "total_stars": 84576
   },
   {
     "owner": "realworld-apps",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 84459
-  },
-  {
-    "owner": "swisskyrepo",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 83687
+    "total_stars": 84461
   },
   {
     "owner": "rohitg00",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 83645
+    "total_stars": 83726
+  },
+  {
+    "owner": "swisskyrepo",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 83709
   },
   {
     "owner": "animate-css",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 83145
-  },
-  {
-    "owner": "toeverything",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 83092
-  },
-  {
-    "owner": "d2l-ai",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 83042
+    "total_stars": 83152
   },
   {
     "owner": "cathrynlavery",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 82959
+    "total_stars": 83142
+  },
+  {
+    "owner": "toeverything",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 83117
+  },
+  {
+    "owner": "d2l-ai",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 83061
   },
   {
     "owner": "Z4nzu",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 82791
+    "total_stars": 82820
   },
   {
     "owner": "blader",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 82398
+    "total_stars": 82737
   },
   {
     "owner": "headroomlabs-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 82311
+    "total_stars": 82369
   },
   {
     "owner": "tonsky",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 82243
+    "total_stars": 82246
   },
   {
     "owner": "ventoy",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 82114
+    "total_stars": 82154
   },
   {
     "owner": "netdata",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 81949
+    "total_stars": 81968
   },
   {
     "owner": "ComposioHQ",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 81901
+    "total_stars": 81958
   },
   {
     "owner": "abi",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 81850
+    "total_stars": 81860
   },
   {
     "owner": "shareAI-lab",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 81825
+    "total_stars": 81844
   },
   {
     "owner": "obsproject",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 81244
-  },
-  {
-    "owner": "hoppscotch",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 81153
+    "total_stars": 81325
   },
   {
     "owner": "usestrix",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 81112
-  },
-  {
-    "owner": "awesomedata",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 81079
+    "total_stars": 81297
   },
   {
     "owner": "Alishahryar1",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 81064
+    "total_stars": 81224
+  },
+  {
+    "owner": "hoppscotch",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 81180
+  },
+  {
+    "owner": "awesomedata",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 81095
   },
   {
     "owner": "dair-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 80920
+    "total_stars": 80936
   },
   {
     "owner": "AppFlowy-IO",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 80655
+    "total_stars": 80698
   },
   {
     "owner": "colbymchenry",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 80452
+    "total_stars": 80526
   },
   {
     "owner": "remotion-dev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 80349
+    "total_stars": 80506
   },
   {
     "owner": "caddyserver",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 80245
+    "total_stars": 80273
   },
   {
     "owner": "coder",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 80118
+    "total_stars": 80125
   },
   {
     "owner": "anuraghazra",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 79843
+    "total_stars": 79840
   },
   {
     "owner": "eternity4719",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 79661
+    "total_stars": 79724
   },
   {
     "owner": "elastic",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 79604
+    "total_stars": 79618
   },
   {
     "owner": "grafana",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 78618
+    "total_stars": 78630
   },
   {
     "owner": "redis",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 78087
+    "total_stars": 78095
   },
   {
     "owner": "tesseract-ocr",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 77980
+    "total_stars": 77998
   },
   {
     "owner": "ZhuLinsen",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 77607
+    "total_stars": 77717
   },
   {
     "owner": "chrislgarry",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 77587
-  },
-  {
-    "owner": "ocornut",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 77542
+    "total_stars": 77608
   },
   {
     "owner": "jingyaogong",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 77493
+    "total_stars": 77586
+  },
+  {
+    "owner": "ocornut",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 77555
   },
   {
     "owner": "Fission-AI",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 77419
+    "total_stars": 77465
   },
   {
     "owner": "nomic-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 77334
+    "total_stars": 77337
   },
   {
     "owner": "nestjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 77284
+    "total_stars": 77297
   },
   {
     "owner": "PKUFlyingPig",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 77112
+    "total_stars": 77113
   },
   {
     "owner": "FortAwesome",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 77093
+    "total_stars": 77097
   },
   {
     "owner": "python",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 76861
+    "total_stars": 76874
   },
   {
     "owner": "MisterBooo",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 76715
+    "total_stars": 76718
   },
   {
     "owner": "binhnguyennus",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 76622
-  },
-  {
-    "owner": "hiyouga",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 76621
+    "total_stars": 76657
   },
   {
     "owner": "ai-job-search-dev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 76582
+    "total_stars": 76647
   },
   {
     "owner": "openbq-org",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 76562
+    "total_stars": 76637
+  },
+  {
+    "owner": "hiyouga",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 76634
   },
   {
     "owner": "juliangarnier",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 76158
+    "total_stars": 76202
   },
   {
     "owner": "Eugeny",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 75923
+    "total_stars": 75924
   },
   {
     "owner": "enaqx",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 75620
-  },
-  {
-    "owner": "thedaviddias",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 75053
-  },
-  {
-    "owner": "josephmisiti",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 75028
+    "total_stars": 75638
   },
   {
     "owner": "hindsightai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 74999
+    "total_stars": 75290
+  },
+  {
+    "owner": "thedaviddias",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 75059
+  },
+  {
+    "owner": "josephmisiti",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 75032
   },
   {
     "owner": "fffaraz",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 74986
+    "total_stars": 75008
   },
   {
     "owner": "asgeirtj",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 74899
-  },
-  {
-    "owner": "twitter",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 74141
+    "total_stars": 74943
   },
   {
     "owner": "shanraisshan",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 73970
+    "total_stars": 74278
+  },
+  {
+    "owner": "twitter",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 74143
   },
   {
     "owner": "prakhar1989",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 73757
-  },
-  {
-    "owner": "unionlabs",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 73682
+    "total_stars": 73789
   },
   {
     "owner": "pallets",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 73654
+    "total_stars": 73691
+  },
+  {
+    "owner": "unionlabs",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 73680
   },
   {
     "owner": "strapi",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 73626
+    "total_stars": 73627
   },
   {
     "owner": "CompVis",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 73621
+    "total_stars": 73626
   },
   {
     "owner": "nektos",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 72970
+    "total_stars": 72972
   },
   {
     "owner": "dani-garcia",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 72873
+    "total_stars": 72925
   },
   {
     "owner": "hakimel",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 72798
-  },
-  {
-    "owner": "moby",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 72408
+    "total_stars": 72804
   },
   {
     "owner": "LadybirdBrowser",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 72292
+    "total_stars": 72425
   },
   {
-    "owner": "protocolbuffers",
+    "owner": "moby",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 72245
+    "total_stars": 72418
   },
   {
     "owner": "cline",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 72242
+    "total_stars": 72260
+  },
+  {
+    "owner": "protocolbuffers",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 72248
   },
   {
     "owner": "docling-project",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 72171
+    "total_stars": 72209
   },
   {
     "owner": "ansible",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 71835
+    "total_stars": 71855
   },
   {
     "owner": "binary-husky",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 71788
-  },
-  {
-    "owner": "code-yeongyu",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 71586
-  },
-  {
-    "owner": "byoungd",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 71560
-  },
-  {
-    "owner": "Nutlope",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 71415
+    "total_stars": 71790
   },
   {
     "owner": "concord-net",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 71392
+    "total_stars": 71642
+  },
+  {
+    "owner": "code-yeongyu",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 71604
+  },
+  {
+    "owner": "Nutlope",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 71603
+  },
+  {
+    "owner": "byoungd",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 71589
   },
   {
     "owner": "BurntSushi",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 71140
-  },
-  {
-    "owner": "swiftlang",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 70724
+    "total_stars": 71181
   },
   {
     "owner": "mem0ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 70722
+    "total_stars": 70749
+  },
+  {
+    "owner": "swiftlang",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 70727
   },
   {
     "owner": "gorhill",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 70362
+    "total_stars": 70387
   },
   {
     "owner": "FFmpeg",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 69904
+    "total_stars": 69976
   },
   {
     "owner": "expressjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 69782
+    "total_stars": 69803
   },
   {
     "owner": "bilawalsidhu",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 69721
+    "total_stars": 69802
   },
   {
     "owner": "Mintplex-Labs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 69410
+    "total_stars": 69444
   },
   {
     "owner": "openinterpreter",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 69097
+    "total_stars": 69102
   },
   {
     "owner": "scikit-learn",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 68591
+    "total_stars": 68627
   },
   {
     "owner": "coollabsio",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 68462
+    "total_stars": 68489
   },
   {
     "owner": "prometheus",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 68433
+    "total_stars": 68463
   },
   {
     "owner": "ChrisTitusTech",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 68266
+    "total_stars": 68355
   },
   {
     "owner": "chartjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 67868
+    "total_stars": 67870
   },
   {
     "owner": "labmlai",
@@ -1965,367 +1965,367 @@
     "owner": "termux",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 67408
-  },
-  {
-    "owner": "xtekky",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 67230
-  },
-  {
-    "owner": "coreyhaines31",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 67177
-  },
-  {
-    "owner": "ayghri",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 67100
+    "total_stars": 67496
   },
   {
     "owner": "tashfeenahmed",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 67070
+    "total_stars": 67396
+  },
+  {
+    "owner": "coreyhaines31",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 67363
+  },
+  {
+    "owner": "xtekky",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 67236
+  },
+  {
+    "owner": "ayghri",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 67206
   },
   {
     "owner": "emilkowalski",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 66763
-  },
-  {
-    "owner": "upstash",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 66667
-  },
-  {
-    "owner": "leonardomso",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 66528
-  },
-  {
-    "owner": "alacritty",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 66527
-  },
-  {
-    "owner": "warpdotdev",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 66360
-  },
-  {
-    "owner": "Niko1221",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 66192
-  },
-  {
-    "owner": "Raphire",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 66182
-  },
-  {
-    "owner": "commaai",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 66049
-  },
-  {
-    "owner": "traefik",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 66032
-  },
-  {
-    "owner": "webpack",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 66013
-  },
-  {
-    "owner": "scrapy",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 65943
-  },
-  {
-    "owner": "nocodb",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 65759
-  },
-  {
-    "owner": "kdn251",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 65568
-  },
-  {
-    "owner": "ryanoasis",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 65494
-  },
-  {
-    "owner": "Gathin23",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 65458
-  },
-  {
-    "owner": "BerriAI",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 65320
-  },
-  {
-    "owner": "ghostty-org",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 65302
-  },
-  {
-    "owner": "lydiahallie",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 65234
-  },
-  {
-    "owner": "usememos",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 65191
-  },
-  {
-    "owner": "virattt",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 65176
-  },
-  {
-    "owner": "marktext",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 65103
+    "total_stars": 66945
   },
   {
     "owner": "ccch1mneyyy",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 64975
+    "total_stars": 66788
+  },
+  {
+    "owner": "upstash",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 66723
+  },
+  {
+    "owner": "Niko1221",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 66682
+  },
+  {
+    "owner": "alacritty",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 66549
+  },
+  {
+    "owner": "leonardomso",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 66531
+  },
+  {
+    "owner": "warpdotdev",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 66372
+  },
+  {
+    "owner": "commaai",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 66351
+  },
+  {
+    "owner": "Raphire",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 66310
+  },
+  {
+    "owner": "traefik",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 66050
+  },
+  {
+    "owner": "webpack",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 66014
+  },
+  {
+    "owner": "scrapy",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 65950
+  },
+  {
+    "owner": "nocodb",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 65768
+  },
+  {
+    "owner": "Gathin23",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 65615
+  },
+  {
+    "owner": "kdn251",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 65566
+  },
+  {
+    "owner": "ryanoasis",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 65501
+  },
+  {
+    "owner": "BerriAI",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 65377
+  },
+  {
+    "owner": "ghostty-org",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 65323
+  },
+  {
+    "owner": "lydiahallie",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 65236
+  },
+  {
+    "owner": "usememos",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 65215
+  },
+  {
+    "owner": "virattt",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 65191
+  },
+  {
+    "owner": "marktext",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 65133
   },
   {
     "owner": "topjohnwu",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 64937
+    "total_stars": 64959
   },
   {
     "owner": "git",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 64836
-  },
-  {
-    "owner": "withastro",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 64712
+    "total_stars": 64852
   },
   {
     "owner": "bilibili",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 64675
+    "total_stars": 64757
   },
   {
-    "owner": "jgraph",
+    "owner": "withastro",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 64527
-  },
-  {
-    "owner": "keras-team",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 64495
+    "total_stars": 64749
   },
   {
     "owner": "sansan0",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 64493
+    "total_stars": 64535
+  },
+  {
+    "owner": "jgraph",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 64531
+  },
+  {
+    "owner": "keras-team",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 64500
   },
   {
     "owner": "tldr-pages",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 64449
+    "total_stars": 64454
   },
   {
     "owner": "makeplane",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 64427
-  },
-  {
-    "owner": "boykopovar",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 63971
+    "total_stars": 64451
   },
   {
     "owner": "ChromeDevTools",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 63955
+    "total_stars": 63991
+  },
+  {
+    "owner": "boykopovar",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 63979
   },
   {
     "owner": "penpot",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 63619
-  },
-  {
-    "owner": "socketio",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 63284
+    "total_stars": 63646
   },
   {
     "owner": "jamiepine",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 63194
+    "total_stars": 63282
+  },
+  {
+    "owner": "socketio",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 63281
   },
   {
     "owner": "resume",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 62911
+    "total_stars": 62908
   },
   {
     "owner": "youngyangyang04",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 62880
+    "total_stars": 62883
   },
   {
     "owner": "pi-hole",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 62857
+    "total_stars": 62873
   },
   {
     "owner": "1c7",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 62831
+    "total_stars": 62846
   },
   {
     "owner": "Lordog",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 62452
+    "total_stars": 62482
   },
   {
     "owner": "twentyhq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 62438
+    "total_stars": 62467
   },
   {
     "owner": "Solido",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 62266
+    "total_stars": 62277
   },
   {
     "owner": "crewAIInc",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 62041
-  },
-  {
-    "owner": "rclone",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 61797
+    "total_stars": 62079
   },
   {
     "owner": "bojieli",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 61777
+    "total_stars": 61821
+  },
+  {
+    "owner": "rclone",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 61810
   },
   {
     "owner": "rust-unofficial",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 61651
+    "total_stars": 61691
   },
   {
     "owner": "reduxjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 61397
+    "total_stars": 61395
   },
   {
     "owner": "lodash",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 61370
-  },
-  {
-    "owner": "starship",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 61236
+    "total_stars": 61386
   },
   {
     "owner": "Imbad0202",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 61195
+    "total_stars": 61277
+  },
+  {
+    "owner": "starship",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 61266
   },
   {
     "owner": "nuxt",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 61138
+    "total_stars": 61140
   },
   {
     "owner": "tiimgreen",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 61079
-  },
-  {
-    "owner": "MemPalace",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 61034
+    "total_stars": 61099
   },
   {
     "owner": "K-Dense-AI",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 61013
+    "total_stars": 61087
+  },
+  {
+    "owner": "MemPalace",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 61048
   },
   {
     "owner": "router-for-me",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 60970
+    "total_stars": 61024
   },
   {
     "owner": "xingshaocheng",
@@ -2337,55 +2337,55 @@
     "owner": "jellyfin",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 60690
+    "total_stars": 60718
   },
   {
     "owner": "hesreallyhim",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 60339
+    "total_stars": 60409
   },
   {
     "owner": "CorentinJ",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 60280
+    "total_stars": 60284
   },
   {
     "owner": "meilisearch",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 60261
+    "total_stars": 60266
   },
   {
     "owner": "adam-p",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 60234
+    "total_stars": 60232
   },
   {
     "owner": "jquery",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 60128
+    "total_stars": 60135
   },
   {
     "owner": "FiloSottile",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 60067
+    "total_stars": 60071
   },
   {
     "owner": "agalwood",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 59838
+    "total_stars": 59887
   },
   {
     "owner": "go-gitea",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 59712
+    "total_stars": 59718
   },
   {
     "owner": "meta-llama",
@@ -2397,13 +2397,13 @@
     "owner": "obsidianmd",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 59308
+    "total_stars": 59402
   },
   {
     "owner": "bannedbook",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 59300
+    "total_stars": 59331
   },
   {
     "owner": "rails",
@@ -2421,157 +2421,157 @@
     "owner": "appwrite",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 59083
+    "total_stars": 59105
   },
   {
     "owner": "wasabeef",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 59026
+    "total_stars": 59045
   },
   {
     "owner": "freqtrade",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 58099
+    "total_stars": 58131
   },
   {
     "owner": "typst",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 57961
+    "total_stars": 57978
   },
   {
     "owner": "aaif-goose",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 57880
+    "total_stars": 57928
   },
   {
     "owner": "scutan90",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 57749
+    "total_stars": 57747
   },
   {
     "owner": "laurent22",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 57708
-  },
-  {
-    "owner": "zylon-ai",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 57685
-  },
-  {
-    "owner": "deepfakes",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 57645
+    "total_stars": 57722
   },
   {
     "owner": "Yuan1z0825",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 57638
+    "total_stars": 57717
+  },
+  {
+    "owner": "zylon-ai",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 57689
+  },
+  {
+    "owner": "deepfakes",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 57650
   },
   {
     "owner": "Zie619",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 57582
-  },
-  {
-    "owner": "firstcontributions",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 57225
+    "total_stars": 57644
   },
   {
     "owner": "JustVugg",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 57183
+    "total_stars": 57273
+  },
+  {
+    "owner": "firstcontributions",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 57249
   },
   {
     "owner": "bmad-code-org",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 57027
+    "total_stars": 57066
   },
   {
     "owner": "ageitgey",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 56943
+    "total_stars": 56945
   },
   {
     "owner": "soimort",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 56836
+    "total_stars": 56838
   },
   {
     "owner": "golang-standards",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 56770
+    "total_stars": 56772
   },
   {
     "owner": "remix-run",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 56675
+    "total_stars": 56672
   },
   {
     "owner": "PowerShell",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 56593
+    "total_stars": 56601
   },
   {
     "owner": "odoo",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 56581
+    "total_stars": 56594
   },
   {
     "owner": "lyswhut",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 56538
-  },
-  {
-    "owner": "WerWolv",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 56388
+    "total_stars": 56566
   },
   {
     "owner": "lukasz-madon",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 56373
+    "total_stars": 56420
+  },
+  {
+    "owner": "WerWolv",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 56391
   },
   {
     "owner": "TryGhost",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 56063
+    "total_stars": 56065
   },
   {
     "owner": "ngosang",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 56052
+    "total_stars": 56055
   },
   {
     "owner": "herdrdev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 55907
+    "total_stars": 55996
   },
   {
     "owner": "gatsbyjs",
@@ -2583,103 +2583,103 @@
     "owner": "azl397985856",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 55697
+    "total_stars": 55695
   },
   {
     "owner": "romkatv",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 55464
+    "total_stars": 55468
   },
   {
     "owner": "KeygraphHQ",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 54887
+    "total_stars": 54941
   },
   {
     "owner": "chinese-poetry",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 54875
+    "total_stars": 54892
   },
   {
     "owner": "wagoodman",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54823
+    "total_stars": 54829
   },
   {
     "owner": "lencx",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54786
-  },
-  {
-    "owner": "dockur",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 54604
-  },
-  {
-    "owner": "upscayl",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 54573
-  },
-  {
-    "owner": "CherryHQ",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 54566
+    "total_stars": 54795
   },
   {
     "owner": "DavidHDev",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54547
+    "total_stars": 54629
+  },
+  {
+    "owner": "upscayl",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 54622
+  },
+  {
+    "owner": "dockur",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 54615
+  },
+  {
+    "owner": "CherryHQ",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 54612
   },
   {
     "owner": "poteto",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54413
+    "total_stars": 54440
   },
   {
     "owner": "vsouza",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54356
+    "total_stars": 54372
   },
   {
     "owner": "mozilla",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 54302
+    "total_stars": 54304
   },
   {
     "owner": "expo",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 54167
+    "total_stars": 54183
   },
   {
     "owner": "elder-plinius",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54132
+    "total_stars": 54145
   },
   {
     "owner": "lllyasviel",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 54128
+    "total_stars": 54135
   },
   {
     "owner": "dkhamsing",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 53948
+    "total_stars": 53976
   },
   {
     "owner": "ElemeFE",
@@ -2688,172 +2688,184 @@
     "total_stars": 53944
   },
   {
-    "owner": "JetBrains",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 53814
-  },
-  {
     "owner": "QuantumNous",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 53769
+    "total_stars": 53834
+  },
+  {
+    "owner": "JetBrains",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 53817
   },
   {
     "owner": "necolas",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 53466
+    "total_stars": 53469
   },
   {
     "owner": "run-llama",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 53302
+    "total_stars": 53309
   },
   {
     "owner": "sickcodes",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 53044
+    "total_stars": 53045
   },
   {
     "owner": "ionic-team",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 52826
+    "total_stars": 52825
   },
   {
     "owner": "prettier",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 52819
+    "total_stars": 52821
   },
   {
     "owner": "etcd-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 52763
+    "total_stars": 52777
   },
   {
     "owner": "dbeaver",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 52730
-  },
-  {
-    "owner": "moeru-ai",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 52465
-  },
-  {
-    "owner": "apple",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 52447
-  },
-  {
-    "owner": "serhii-londar",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 52428
-  },
-  {
-    "owner": "skylot",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 52392
-  },
-  {
-    "owner": "roboflow",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 52159
-  },
-  {
-    "owner": "Avik-Jain",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 52090
+    "total_stars": 52738
   },
   {
     "owner": "sickn33",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 51905
+    "total_stars": 52526
   },
   {
-    "owner": "tldraw",
+    "owner": "moeru-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51902
+    "total_stars": 52491
+  },
+  {
+    "owner": "apple",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 52451
+  },
+  {
+    "owner": "serhii-londar",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 52444
+  },
+  {
+    "owner": "skylot",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 52404
+  },
+  {
+    "owner": "roboflow",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 52186
+  },
+  {
+    "owner": "Avik-Jain",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 52091
   },
   {
     "owner": "MHSanaei",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 51881
+    "total_stars": 51939
+  },
+  {
+    "owner": "tldraw",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 51908
   },
   {
     "owner": "jekyll",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51844
+    "total_stars": 51842
   },
   {
     "owner": "charlax",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 51746
+    "total_stars": 51745
   },
   {
     "owner": "ClickHouse",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51607
+    "total_stars": 51625
   },
   {
     "owner": "DefinitelyTyped",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51532
+    "total_stars": 51534
   },
   {
     "owner": "ethereum",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51506
+    "total_stars": 51510
   },
   {
     "owner": "team-spotube",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51429
+    "total_stars": 51447
   },
   {
     "owner": "chenglou",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 51217
+    "total_stars": 51222
   },
   {
     "owner": "nlohmann",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 51143
+    "total_stars": 51146
   },
   {
     "owner": "cypress-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51077
+    "total_stars": 51083
   },
   {
     "owner": "metabase",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 51007
+    "total_stars": 51027
+  },
+  {
+    "owner": "mudler",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 50995
+  },
+  {
+    "owner": "tmux",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 50991
   },
   {
     "owner": "Semantic-Org",
@@ -2862,232 +2874,220 @@
     "total_stars": 50974
   },
   {
-    "owner": "tmux",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 50974
-  },
-  {
-    "owner": "mudler",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 50967
-  },
-  {
     "owner": "calcom",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 50952
+    "total_stars": 50972
   },
   {
     "owner": "pandas-dev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 50829
+    "total_stars": 50842
   },
   {
     "owner": "huginn",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 50816
+    "total_stars": 50833
   },
   {
     "owner": "TanStack",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 50753
+    "total_stars": 50766
   },
   {
     "owner": "mastodon",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 50748
-  },
-  {
-    "owner": "x64dbg",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 50637
-  },
-  {
-    "owner": "Homebrew",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 50629
-  },
-  {
-    "owner": "bevyengine",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 50600
-  },
-  {
-    "owner": "jakevdp",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 50597
-  },
-  {
-    "owner": "AlistGo",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 50545
-  },
-  {
-    "owner": "Aider-AI",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 50529
-  },
-  {
-    "owner": "GokuMohandas",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 50454
+    "total_stars": 50756
   },
   {
     "owner": "yetone",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 50422
+    "total_stars": 50678
+  },
+  {
+    "owner": "x64dbg",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 50646
+  },
+  {
+    "owner": "bevyengine",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 50639
+  },
+  {
+    "owner": "Homebrew",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 50634
+  },
+  {
+    "owner": "jakevdp",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 50605
+  },
+  {
+    "owner": "AlistGo",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 50548
+  },
+  {
+    "owner": "Aider-AI",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 50547
+  },
+  {
+    "owner": "GokuMohandas",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 50466
   },
   {
     "owner": "shiyu-coder",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 50246
+    "total_stars": 50360
   },
   {
     "owner": "DovAmir",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 50180
+    "total_stars": 50196
   },
   {
     "owner": "DeusData",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 50172
+    "total_stars": 50195
   },
   {
     "owner": "jgthms",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 50013
+    "total_stars": 50014
   },
   {
     "owner": "slidevjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 49884
+    "total_stars": 49887
   },
   {
     "owner": "NARKOZ",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 49874
-  },
-  {
-    "owner": "akullpp",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 49814
+    "total_stars": 49877
   },
   {
     "owner": "algorithm-visualizer",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 49794
+    "total_stars": 49829
+  },
+  {
+    "owner": "akullpp",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 49821
   },
   {
     "owner": "bigskysoftware",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 49700
+    "total_stars": 49701
   },
   {
     "owner": "hiroi-sora",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 49572
+    "total_stars": 49604
   },
   {
     "owner": "paperless-ngx",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 49456
+    "total_stars": 49484
   },
   {
     "owner": "JuliaLang",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 49337
+    "total_stars": 49339
   },
   {
     "owner": "abhigyanpatwari",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 49229
+    "total_stars": 49238
   },
   {
     "owner": "pixijs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 49174
+    "total_stars": 49192
   },
   {
     "owner": "brillout",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 49116
+    "total_stars": 49124
   },
   {
     "owner": "usebruno",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48920
+    "total_stars": 48931
   },
   {
     "owner": "exo-explore",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48868
+    "total_stars": 48886
   },
   {
     "owner": "jeecgboot",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48838
+    "total_stars": 48849
   },
   {
     "owner": "omacom",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48745
+    "total_stars": 48793
   },
   {
     "owner": "GitHubDaily",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48722
+    "total_stars": 48733
   },
   {
     "owner": "SimplifyJobs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48679
-  },
-  {
-    "owner": "iamkun",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 48616
+    "total_stars": 48681
   },
   {
     "owner": "AstrBotDevs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48592
+    "total_stars": 48621
+  },
+  {
+    "owner": "iamkun",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 48618
   },
   {
     "owner": "type-challenges",
@@ -3099,55 +3099,61 @@
     "owner": "zhayujie",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 48414
+    "total_stars": 48430
   },
   {
     "owner": "LibreChat-AI",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48382
+    "total_stars": 48402
   },
   {
     "owner": "nvm-windows",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48349
+    "total_stars": 48352
   },
   {
     "owner": "discourse",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48208
+    "total_stars": 48213
   },
   {
     "owner": "ReactiveX",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48136
+    "total_stars": 48133
   },
   {
     "owner": "dypsilon",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 48109
+    "total_stars": 48123
+  },
+  {
+    "owner": "THU-MAIC",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 48123
   },
   {
     "owner": "acmesh-official",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48068
-  },
-  {
-    "owner": "luongnv89",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 48060
+    "total_stars": 48073
   },
   {
     "owner": "imputnet",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 48056
+    "total_stars": 48073
+  },
+  {
+    "owner": "luongnv89",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 48073
   },
   {
     "owner": "gogs",
@@ -3156,142 +3162,148 @@
     "total_stars": 48054
   },
   {
-    "owner": "THU-MAIC",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 47999
-  },
-  {
     "owner": "chatanywhere",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47926
+    "total_stars": 47994
   },
   {
     "owner": "moment",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47844
+    "total_stars": 47843
   },
   {
     "owner": "prisma",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47829
-  },
-  {
-    "owner": "oobabooga",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 47769
-  },
-  {
-    "owner": "mitmproxy",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 47768
+    "total_stars": 47828
   },
   {
     "owner": "Wei-Shaw",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47766
+    "total_stars": 47808
+  },
+  {
+    "owner": "mitmproxy",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 47785
+  },
+  {
+    "owner": "oobabooga",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 47765
   },
   {
     "owner": "siyuan-note",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47747
+    "total_stars": 47758
   },
   {
     "owner": "DIYgod",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47723
+    "total_stars": 47730
   },
   {
     "owner": "minimaxir",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47715
+    "total_stars": 47717
   },
   {
     "owner": "9001",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47679
+    "total_stars": 47688
   },
   {
     "owner": "cli",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47627
+    "total_stars": 47655
   },
   {
     "owner": "iina",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47597
+    "total_stars": 47610
   },
   {
     "owner": "DataTalksClub",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47512
+    "total_stars": 47533
   },
   {
     "owner": "karanpratapsingh",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47490
+    "total_stars": 47507
   },
   {
     "owner": "ifixai-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47470
+    "total_stars": 47456
   },
   {
     "owner": "gedoor",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47424
+    "total_stars": 47435
   },
   {
     "owner": "zhongyang219",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47420
-  },
-  {
-    "owner": "slab",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 47376
+    "total_stars": 47428
   },
   {
     "owner": "files-community",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47374
+    "total_stars": 47408
+  },
+  {
+    "owner": "slab",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 47377
+  },
+  {
+    "owner": "BaaRai",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 47346
   },
   {
     "owner": "helix-editor",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47318
-  },
-  {
-    "owner": "jgm",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 47317
+    "total_stars": 47338
   },
   {
     "owner": "mifi",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 47285
+    "total_stars": 47334
+  },
+  {
+    "owner": "jgm",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 47330
+  },
+  {
+    "owner": "juanfont",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 47085
   },
   {
     "owner": "typescript-cheatsheets",
@@ -3303,217 +3315,205 @@
     "owner": "juspay",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 47056
-  },
-  {
-    "owner": "juanfont",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 47046
+    "total_stars": 47073
   },
   {
     "owner": "serverless",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46934
+    "total_stars": 46933
   },
   {
     "owner": "milvus-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46911
+    "total_stars": 46916
   },
   {
     "owner": "v2ray",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46891
+    "total_stars": 46885
   },
   {
     "owner": "streamlit",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46832
+    "total_stars": 46847
   },
   {
     "owner": "vnpy",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 46805
+    "total_stars": 46810
   },
   {
     "owner": "LeCoupa",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 46791
+    "total_stars": 46797
   },
   {
     "owner": "janhq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46752
+    "total_stars": 46769
   },
   {
     "owner": "reactive-resume",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46721
+    "total_stars": 46741
   },
   {
     "owner": "RocketChat",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46670
+    "total_stars": 46686
   },
   {
     "owner": "gkd-kit",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46591
+    "total_stars": 46637
   },
   {
     "owner": "zhaoxuya520",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 46591
-  },
-  {
-    "owner": "BaaRai",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 46559
+    "total_stars": 46616
   },
   {
     "owner": "Predidit",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 46504
+    "total_stars": 46594
   },
   {
     "owner": "zen-browser",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46434
+    "total_stars": 46456
   },
   {
     "owner": "coqui-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46347
+    "total_stars": 46349
   },
   {
     "owner": "payloadcms",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46335
+    "total_stars": 46347
   },
   {
     "owner": "charmbracelet",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46126
+    "total_stars": 46143
   },
   {
     "owner": "Leaflet",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46089
-  },
-  {
-    "owner": "ziishaned",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 46016
+    "total_stars": 46099
   },
   {
     "owner": "getsentry",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 46007
+    "total_stars": 46013
+  },
+  {
+    "owner": "ziishaned",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 46013
   },
   {
     "owner": "logseq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45943
+    "total_stars": 45956
   },
   {
     "owner": "android",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45931
+    "total_stars": 45933
   },
   {
     "owner": "Crosstalk-Solutions",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45754
+    "total_stars": 45810
   },
   {
     "owner": "ColorlibHQ",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45718
+    "total_stars": 45716
   },
   {
     "owner": "isocpp",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45544
+    "total_stars": 45546
   },
   {
     "owner": "DataExpert-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45530
+    "total_stars": 45540
   },
   {
     "owner": "grpc",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45506
+    "total_stars": 45507
   },
   {
     "owner": "jestjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45459
+    "total_stars": 45458
   },
   {
     "owner": "ccxt",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45266
+    "total_stars": 45288
   },
   {
     "owner": "pyenv",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45193
+    "total_stars": 45200
   },
   {
     "owner": "SunshineStream",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 45110
+    "total_stars": 45158
   },
   {
     "owner": "zbezj",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 45048
+    "total_stars": 45061
   },
   {
     "owner": "spf13",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44964
+    "total_stars": 44970
   },
   {
     "owner": "react-hook-form",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44954
+    "total_stars": 44955
   },
   {
     "owner": "sudheerj",
@@ -3525,7 +3525,7 @@
     "owner": "NaiboWang",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44846
+    "total_stars": 44845
   },
   {
     "owner": "meteor",
@@ -3537,67 +3537,73 @@
     "owner": "AykutSarac",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44732
+    "total_stars": 44730
   },
   {
     "owner": "colinhacks",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44608
-  },
-  {
-    "owner": "ray-project",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 44562
+    "total_stars": 44630
   },
   {
     "owner": "ManimCommunity",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44497
+    "total_stars": 44576
+  },
+  {
+    "owner": "ray-project",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 44568
   },
   {
     "owner": "lyogavin",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44477
+    "total_stars": 44495
   },
   {
     "owner": "HeyPuter",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44395
+    "total_stars": 44402
   },
   {
     "owner": "gradio-app",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44342
+    "total_stars": 44349
   },
   {
     "owner": "sxyazi",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44181
+    "total_stars": 44207
   },
   {
     "owner": "gitroomhq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44143
+    "total_stars": 44203
   },
   {
     "owner": "duckdb",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44135
+    "total_stars": 44172
   },
   {
     "owner": "exelban",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44122
+    "total_stars": 44144
+  },
+  {
+    "owner": "freefq",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 44106
   },
   {
     "owner": "babel",
@@ -3606,28 +3612,28 @@
     "total_stars": 44091
   },
   {
-    "owner": "freefq",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 44069
-  },
-  {
     "owner": "GyulyVGC",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 44035
+    "total_stars": 44090
   },
   {
     "owner": "parcel-bundler",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 44032
+    "total_stars": 44031
   },
   {
     "owner": "ashishps1",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43984
+    "total_stars": 44008
+  },
+  {
+    "owner": "wshobson",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 43976
   },
   {
     "owner": "streamich",
@@ -3636,52 +3642,46 @@
     "total_stars": 43966
   },
   {
-    "owner": "wshobson",
+    "owner": "hmjz100",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43945
-  },
-  {
-    "owner": "curl",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 43864
-  },
-  {
-    "owner": "volcengine",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 43854
+    "total_stars": 43932
   },
   {
     "owner": "linshenkx",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43853
+    "total_stars": 43900
+  },
+  {
+    "owner": "volcengine",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 43887
+  },
+  {
+    "owner": "curl",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 43872
   },
   {
     "owner": "aria2",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43852
-  },
-  {
-    "owner": "hmjz100",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 43852
-  },
-  {
-    "owner": "astaxie",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 43819
+    "total_stars": 43860
   },
   {
     "owner": "Donchitos",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43724
+    "total_stars": 43827
+  },
+  {
+    "owner": "astaxie",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 43818
   },
   {
     "owner": "aymericdamien",
@@ -3693,55 +3693,61 @@
     "owner": "Light-City",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43659
+    "total_stars": 43657
   },
   {
     "owner": "XTLS",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43571
+    "total_stars": 43583
   },
   {
     "owner": "agno-agi",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43554
-  },
-  {
-    "owner": "alex",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 43520
+    "total_stars": 43558
   },
   {
     "owner": "lightpanda-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43514
+    "total_stars": 43553
+  },
+  {
+    "owner": "alex",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 43523
   },
   {
     "owner": "ziglang",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43480
+    "total_stars": 43479
   },
   {
     "owner": "deepspeedai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43455
+    "total_stars": 43461
   },
   {
     "owner": "Unitech",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43344
+    "total_stars": 43343
+  },
+  {
+    "owner": "cjpais",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 43286
   },
   {
     "owner": "tinyhumansai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 43238
+    "total_stars": 43251
   },
   {
     "owner": "saadeghi",
@@ -3750,82 +3756,76 @@
     "total_stars": 43223
   },
   {
-    "owner": "cjpais",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 43165
-  },
-  {
     "owner": "faif",
     "owner_type": "User",
     "repository_count": 1,
     "total_stars": 43143
   },
   {
+    "owner": "mksglu",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 43093
+  },
+  {
     "owner": "lfnovo",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 43005
+    "total_stars": 43033
   },
   {
     "owner": "qbittorrent",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42863
+    "total_stars": 42894
   },
   {
     "owner": "mingrammer",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 42861
+    "total_stars": 42863
   },
   {
     "owner": "chatboxai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42819
-  },
-  {
-    "owner": "mksglu",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 42747
+    "total_stars": 42825
   },
   {
     "owner": "fastlane",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42670
+    "total_stars": 42676
   },
   {
     "owner": "apachecn",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42653
+    "total_stars": 42654
   },
   {
     "owner": "k88hudson",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 42568
+    "total_stars": 42569
   },
   {
     "owner": "patchy631",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 42462
+    "total_stars": 42472
   },
   {
     "owner": "ShareX",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42426
+    "total_stars": 42459
   },
   {
     "owner": "Alamofire",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42396
+    "total_stars": 42395
   },
   {
     "owner": "LC044",
@@ -3834,64 +3834,70 @@
     "total_stars": 42381
   },
   {
-    "owner": "tabler",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 42280
-  },
-  {
     "owner": "frappe",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42273
+    "total_stars": 42304
+  },
+  {
+    "owner": "tabler",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 42283
   },
   {
     "owner": "goabstract",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 42263
-  },
-  {
-    "owner": "soxoj",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 42067
-  },
-  {
-    "owner": "php",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 42015
+    "total_stars": 42274
   },
   {
     "owner": "h4ckf0r0day",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41944
+    "total_stars": 42172
+  },
+  {
+    "owner": "soxoj",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 42092
+  },
+  {
+    "owner": "php",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 42018
   },
   {
     "owner": "chubin",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41924
+    "total_stars": 41928
   },
   {
     "owner": "nolimits4web",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41922
+    "total_stars": 41923
   },
   {
     "owner": "llvm",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41880
+    "total_stars": 41889
   },
   {
     "owner": "hexojs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41789
+    "total_stars": 41792
+  },
+  {
+    "owner": "AlexsJones",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 41708
   },
   {
     "owner": "dcloudio",
@@ -3900,136 +3906,130 @@
     "total_stars": 41702
   },
   {
-    "owner": "aseprite",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 41671
-  },
-  {
     "owner": "chatwoot",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41658
+    "total_stars": 41695
+  },
+  {
+    "owner": "aseprite",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41692
   },
   {
     "owner": "PostHog",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41641
-  },
-  {
-    "owner": "AlexsJones",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 41628
-  },
-  {
-    "owner": "outline",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 41606
-  },
-  {
-    "owner": "QSCTech",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 41557
-  },
-  {
-    "owner": "CorentinTh",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 41530
+    "total_stars": 41664
   },
   {
     "owner": "maboloshi",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41523
+    "total_stars": 41655
   },
   {
-    "owner": "TeamNewPipe",
+    "owner": "outline",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41497
+    "total_stars": 41615
+  },
+  {
+    "owner": "QSCTech",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41563
   },
   {
     "owner": "can1357",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41454
+    "total_stars": 41541
+  },
+  {
+    "owner": "CorentinTh",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 41534
+  },
+  {
+    "owner": "TeamNewPipe",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41515
   },
   {
     "owner": "vim",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41453
+    "total_stars": 41458
   },
   {
     "owner": "yarnpkg",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41451
-  },
-  {
-    "owner": "hpcaitech",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 41418
+    "total_stars": 41450
   },
   {
     "owner": "remoteintech",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41417
+    "total_stars": 41431
   },
   {
-    "owner": "Yeachan-Heo",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 41399
-  },
-  {
-    "owner": "ToolJet",
+    "owner": "hpcaitech",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41396
+    "total_stars": 41419
   },
   {
     "owner": "VectifyAI",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41396
+    "total_stars": 41403
+  },
+  {
+    "owner": "Yeachan-Heo",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 41402
+  },
+  {
+    "owner": "ToolJet",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41400
   },
   {
     "owner": "appsmithorg",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41389
+    "total_stars": 41388
   },
   {
     "owner": "nushell",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41323
+    "total_stars": 41337
   },
   {
     "owner": "JCodesMore",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41319
+    "total_stars": 41335
   },
   {
     "owner": "datalab-to",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41294
+    "total_stars": 41305
   },
   {
     "owner": "codewhale-hq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41282
+    "total_stars": 41292
   },
   {
     "owner": "PatrickJS",
@@ -4038,70 +4038,76 @@
     "total_stars": 41258
   },
   {
-    "owner": "schollz",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 41224
-  },
-  {
     "owner": "aquasecurity",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41205
+    "total_stars": 41235
+  },
+  {
+    "owner": "schollz",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 41231
   },
   {
     "owner": "tailscale",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41157
-  },
-  {
-    "owner": "nwjs",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 41138
+    "total_stars": 41227
   },
   {
     "owner": "ajeetdsouza",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41127
+    "total_stars": 41153
   },
   {
-    "owner": "gofiber",
+    "owner": "nwjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41098
-  },
-  {
-    "owner": "phaserjs",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 41098
+    "total_stars": 41137
   },
   {
     "owner": "SagerNet",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41081
+    "total_stars": 41120
+  },
+  {
+    "owner": "gofiber",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41114
+  },
+  {
+    "owner": "phaserjs",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41106
   },
   {
     "owner": "YunaiV",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 41061
+    "total_stars": 41067
   },
   {
     "owner": "vuetifyjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41058
+    "total_stars": 41057
   },
   {
     "owner": "hyprwm",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 41019
+    "total_stars": 41025
+  },
+  {
+    "owner": "trpc",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 41020
   },
   {
     "owner": "styled-components",
@@ -4110,40 +4116,40 @@
     "total_stars": 40988
   },
   {
-    "owner": "trpc",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 40985
-  },
-  {
     "owner": "bailicangdu",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 40923
+    "total_stars": 40921
   },
   {
     "owner": "umami-software",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40893
+    "total_stars": 40908
+  },
+  {
+    "owner": "alchaincyf",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 40864
   },
   {
     "owner": "pingcap",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40842
+    "total_stars": 40846
   },
   {
     "owner": "pola-rs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40811
+    "total_stars": 40819
   },
   {
     "owner": "chakra-ui",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40809
+    "total_stars": 40810
   },
   {
     "owner": "zai-org",
@@ -4152,58 +4158,52 @@
     "total_stars": 40796
   },
   {
-    "owner": "alchaincyf",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 40782
-  },
-  {
     "owner": "halo-dev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40743
+    "total_stars": 40770
   },
   {
     "owner": "searxng",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40658
-  },
-  {
-    "owner": "hehonghui",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 40584
+    "total_stars": 40683
   },
   {
     "owner": "virgiliojr94",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 40583
+    "total_stars": 40620
+  },
+  {
+    "owner": "hehonghui",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 40603
   },
   {
     "owner": "photoprism",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40555
+    "total_stars": 40561
   },
   {
     "owner": "novuhq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40526
+    "total_stars": 40531
   },
   {
     "owner": "drawdb-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40520
+    "total_stars": 40522
   },
   {
     "owner": "koalaman",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 40495
+    "total_stars": 40505
   },
   {
     "owner": "wg",
@@ -4215,31 +4215,37 @@
     "owner": "vadimdemedes",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 40407
+    "total_stars": 40408
   },
   {
     "owner": "videojs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40324
+    "total_stars": 40325
   },
   {
     "owner": "evanw",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 40265
+    "total_stars": 40266
+  },
+  {
+    "owner": "ahujasid",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 40246
   },
   {
     "owner": "DioxusLabs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40201
+    "total_stars": 40213
   },
   {
     "owner": "ZuodaoTech",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 40133
+    "total_stars": 40147
   },
   {
     "owner": "2noise",
@@ -4248,8 +4254,8 @@
     "total_stars": 40071
   },
   {
-    "owner": "ahujasid",
-    "owner_type": "User",
+    "owner": "sgl-project",
+    "owner_type": "Organization",
     "repository_count": 1,
     "total_stars": 40041
   },
@@ -4260,152 +4266,152 @@
     "total_stars": 40031
   },
   {
-    "owner": "sgl-project",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 40015
-  },
-  {
     "owner": "mindsdb",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39916
+    "total_stars": 39918
   },
   {
     "owner": "mattermost",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39877
+    "total_stars": 39886
   },
   {
     "owner": "spacedriveapp",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39872
+    "total_stars": 39886
   },
   {
     "owner": "rapid7",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39849
-  },
-  {
-    "owner": "huiyadanli",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 39722
-  },
-  {
-    "owner": "The-Vibe-Company",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39705
-  },
-  {
-    "owner": "Tencent",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39703
-  },
-  {
-    "owner": "RVC-Project",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39695
+    "total_stars": 39853
   },
   {
     "owner": "elementalsouls",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 39616
+    "total_stars": 39837
+  },
+  {
+    "owner": "huiyadanli",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 39729
+  },
+  {
+    "owner": "Tencent",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39721
+  },
+  {
+    "owner": "RVC-Project",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39716
+  },
+  {
+    "owner": "The-Vibe-Company",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39709
   },
   {
     "owner": "floodsung",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 39591
+    "total_stars": 39595
   },
   {
     "owner": "stanfordnlp",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39583
-  },
-  {
-    "owner": "lm-sys",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39552
+    "total_stars": 39593
   },
   {
     "owner": "TriliumNext",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39551
+    "total_stars": 39566
   },
   {
-    "owner": "RSSNext",
+    "owner": "lm-sys",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39522
-  },
-  {
-    "owner": "xyflow",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39441
+    "total_stars": 39550
   },
   {
     "owner": "Anil-matcha",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 39425
+    "total_stars": 39548
+  },
+  {
+    "owner": "RSSNext",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39523
+  },
+  {
+    "owner": "xyflow",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39445
   },
   {
     "owner": "suno-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39412
+    "total_stars": 39416
   },
   {
     "owner": "AdguardTeam",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39400
+    "total_stars": 39414
   },
   {
     "owner": "ueberdosis",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39337
+    "total_stars": 39346
   },
   {
     "owner": "CopilotKit",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39331
-  },
-  {
-    "owner": "sqlmapproject",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39276
-  },
-  {
-    "owner": "lapce",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39243
+    "total_stars": 39342
   },
   {
     "owner": "vorssaint",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 39240
+    "total_stars": 39322
+  },
+  {
+    "owner": "sqlmapproject",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39289
+  },
+  {
+    "owner": "lapce",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 39251
   },
   {
     "owner": "kilimchoi",
     "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 39144
+  },
+  {
+    "owner": "Dokploy",
+    "owner_type": "Organization",
     "repository_count": 1,
     "total_stars": 39142
   },
@@ -4413,46 +4419,40 @@
     "owner": "PDFMathTranslate",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39131
-  },
-  {
-    "owner": "Dokploy",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 39130
+    "total_stars": 39139
   },
   {
     "owner": "harness",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39126
+    "total_stars": 39131
   },
   {
     "owner": "gto76",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 39116
+    "total_stars": 39122
   },
   {
     "owner": "preactjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39056
+    "total_stars": 39054
   },
   {
-    "owner": "directus",
+    "owner": "servo",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39014
+    "total_stars": 39030
   },
   {
     "owner": "portainer",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 39012
+    "total_stars": 39020
   },
   {
-    "owner": "servo",
+    "owner": "directus",
     "owner_type": "Organization",
     "repository_count": 1,
     "total_stars": 39012
@@ -4467,79 +4467,79 @@
     "owner": "langfuse",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38821
-  },
-  {
-    "owner": "httpie",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 38763
-  },
-  {
-    "owner": "Dogfalo",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 38751
+    "total_stars": 38848
   },
   {
     "owner": "blakeblackshear",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38745
+    "total_stars": 38775
+  },
+  {
+    "owner": "httpie",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 38769
   },
   {
     "owner": "pbatard",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38745
+    "total_stars": 38761
   },
   {
-    "owner": "chatchat-space",
-    "owner_type": "Organization",
+    "owner": "Dogfalo",
+    "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38721
+    "total_stars": 38749
   },
   {
     "owner": "glanceapp",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38712
+    "total_stars": 38727
+  },
+  {
+    "owner": "chatchat-space",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 38718
   },
   {
     "owner": "mpv-player",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38679
+    "total_stars": 38696
   },
   {
     "owner": "musistudio",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38643
+    "total_stars": 38649
+  },
+  {
+    "owner": "webadderallorg",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 38636
   },
   {
     "owner": "firecracker-microvm",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38610
+    "total_stars": 38626
+  },
+  {
+    "owner": "ItzCrazyKns",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 38603
   },
   {
     "owner": "istio",
     "owner_type": "Organization",
     "repository_count": 1,
     "total_stars": 38602
-  },
-  {
-    "owner": "webadderallorg",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 38587
-  },
-  {
-    "owner": "ItzCrazyKns",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 38583
   },
   {
     "owner": "dotnet",
@@ -4551,91 +4551,91 @@
     "owner": "khoj-ai",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38488
-  },
-  {
-    "owner": "myshell-ai",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 38454
+    "total_stars": 38503
   },
   {
     "owner": "keycloak",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38453
+    "total_stars": 38467
   },
   {
-    "owner": "huihut",
-    "owner_type": "User",
+    "owner": "myshell-ai",
+    "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38344
+    "total_stars": 38456
   },
   {
     "owner": "Flowseal",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38292
+    "total_stars": 38374
+  },
+  {
+    "owner": "huihut",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 38348
   },
   {
     "owner": "mouredev",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38290
+    "total_stars": 38296
   },
   {
     "owner": "vlang",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38285
+    "total_stars": 38284
   },
   {
     "owner": "xinntao",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38255
+    "total_stars": 38275
   },
   {
     "owner": "google-ai-edge",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38239
+    "total_stars": 38249
   },
   {
     "owner": "exacity",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38217
+    "total_stars": 38219
   },
   {
     "owner": "fengdu78",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38197
+    "total_stars": 38199
   },
   {
     "owner": "PKUanonym",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 38185
-  },
-  {
-    "owner": "PhilJay",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 38174
+    "total_stars": 38184
   },
   {
     "owner": "block",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38171
+    "total_stars": 38177
+  },
+  {
+    "owner": "PhilJay",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 38175
   },
   {
     "owner": "impress",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 38147
+    "total_stars": 38146
   },
   {
     "owner": "alebcay",
@@ -4647,109 +4647,121 @@
     "owner": "restic",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37977
+    "total_stars": 38005
   },
   {
     "owner": "anywhere-labs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37972
+    "total_stars": 38004
   },
   {
     "owner": "nextcloud",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37898
+    "total_stars": 37917
   },
   {
     "owner": "IceWhaleTech",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37887
-  },
-  {
-    "owner": "FreeCodeCampChina",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37789
-  },
-  {
-    "owner": "NervJS",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37781
-  },
-  {
-    "owner": "mukul975",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37775
-  },
-  {
-    "owner": "medusajs",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37769
-  },
-  {
-    "owner": "TencentARC",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37732
-  },
-  {
-    "owner": "denysdovhan",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37686
-  },
-  {
-    "owner": "1Panel-dev",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37670
-  },
-  {
-    "owner": "DayuanJiang",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37631
+    "total_stars": 37893
   },
   {
     "owner": "KnifeLemon",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 37606
+    "total_stars": 37877
+  },
+  {
+    "owner": "mukul975",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37835
+  },
+  {
+    "owner": "FreeCodeCampChina",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37790
+  },
+  {
+    "owner": "medusajs",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37786
+  },
+  {
+    "owner": "NervJS",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37782
+  },
+  {
+    "owner": "TencentARC",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37735
+  },
+  {
+    "owner": "denysdovhan",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37688
+  },
+  {
+    "owner": "1Panel-dev",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37675
+  },
+  {
+    "owner": "DayuanJiang",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37639
   },
   {
     "owner": "songquanpeng",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 37591
+    "total_stars": 37594
   },
   {
     "owner": "fastify",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37526
-  },
-  {
-    "owner": "utmapp",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37402
-  },
-  {
-    "owner": "veggiemonk",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37399
+    "total_stars": 37537
   },
   {
     "owner": "rustfs",
     "owner_type": "Organization",
     "repository_count": 1,
+    "total_stars": 37413
+  },
+  {
+    "owner": "utmapp",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37413
+  },
+  {
+    "owner": "veggiemonk",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37400
+  },
+  {
+    "owner": "permissionlesstech",
+    "owner_type": "Organization",
+    "repository_count": 1,
     "total_stars": 37396
+  },
+  {
+    "owner": "wailsapp",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37392
   },
   {
     "owner": "GorvGoyl",
@@ -4758,106 +4770,94 @@
     "total_stars": 37390
   },
   {
-    "owner": "permissionlesstech",
-    "owner_type": "Organization",
+    "owner": "yuliskov",
+    "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 37385
-  },
-  {
-    "owner": "wailsapp",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37384
+    "total_stars": 37390
   },
   {
     "owner": "markedjs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37373
-  },
-  {
-    "owner": "yuliskov",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37350
+    "total_stars": 37375
   },
   {
     "owner": "LAION-AI",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37341
-  },
-  {
-    "owner": "eugenp",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37296
-  },
-  {
-    "owner": "pnpm",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37286
-  },
-  {
-    "owner": "0voice",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37222
-  },
-  {
-    "owner": "jdx",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37198
+    "total_stars": 37340
   },
   {
     "owner": "RikkaApps",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 37195
-  },
-  {
-    "owner": "satwikkansal",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37170
-  },
-  {
-    "owner": "casey",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 37141
-  },
-  {
-    "owner": "solidjs",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 37129
+    "total_stars": 37319
   },
   {
     "owner": "liquidslr",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 37121
+    "total_stars": 37300
+  },
+  {
+    "owner": "eugenp",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37297
+  },
+  {
+    "owner": "pnpm",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37295
+  },
+  {
+    "owner": "jdx",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37227
+  },
+  {
+    "owner": "0voice",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37220
+  },
+  {
+    "owner": "satwikkansal",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37171
+  },
+  {
+    "owner": "casey",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 37151
+  },
+  {
+    "owner": "solidjs",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 37135
   },
   {
     "owner": "motiondivision",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36974
-  },
-  {
-    "owner": "AobingJava",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 36950
+    "total_stars": 37033
   },
   {
     "owner": "SillyTavern",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36923
+    "total_stars": 36957
+  },
+  {
+    "owner": "AobingJava",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 36947
   },
   {
     "owner": "babysor",
@@ -4869,43 +4869,43 @@
     "owner": "Leey21",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36837
-  },
-  {
-    "owner": "jax-ml",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 36805
+    "total_stars": 36846
   },
   {
     "owner": "MetaCubeX",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36805
+    "total_stars": 36828
+  },
+  {
+    "owner": "jax-ml",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 36810
   },
   {
     "owner": "gchq",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36795
+    "total_stars": 36805
   },
   {
     "owner": "freestylefly",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36773
-  },
-  {
-    "owner": "zellij-org",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 36715
+    "total_stars": 36788
   },
   {
     "owner": "FreeCAD",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36712
+    "total_stars": 36735
+  },
+  {
+    "owner": "zellij-org",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 36735
   },
   {
     "owner": "typeorm",
@@ -4917,49 +4917,55 @@
     "owner": "continuedev",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36698
+    "total_stars": 36700
   },
   {
     "owner": "seaweedfs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36679
+    "total_stars": 36693
   },
   {
     "owner": "date-fns",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36667
+    "total_stars": 36674
   },
   {
     "owner": "jqlang",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36616
+    "total_stars": 36622
   },
   {
     "owner": "drizzle-team",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36595
+    "total_stars": 36616
   },
   {
     "owner": "vxcontrol",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36556
+    "total_stars": 36592
   },
   {
     "owner": "hankcs",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36555
+    "total_stars": 36556
   },
   {
     "owner": "dgtlmoon",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36533
+    "total_stars": 36550
+  },
+  {
+    "owner": "trycua",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 36503
   },
   {
     "owner": "open-guides",
@@ -4971,77 +4977,77 @@
     "owner": "formulahendry",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36454
+    "total_stars": 36453
   },
   {
     "owner": "NandhaKishorM",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36429
+    "total_stars": 36443
   },
   {
     "owner": "geekan",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36415
-  },
-  {
-    "owner": "trycua",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 36402
+    "total_stars": 36418
   },
   {
     "owner": "qarmin",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36361
-  },
-  {
-    "owner": "SheetJS",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 36338
+    "total_stars": 36402
   },
   {
     "owner": "AgriciDaniel",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36282
+    "total_stars": 36375
+  },
+  {
+    "owner": "SheetJS",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 36341
   },
   {
     "owner": "zsh-users",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36271
-  },
-  {
-    "owner": "ryanhanwu",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 36205
-  },
-  {
-    "owner": "binwiederhier",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 36201
+    "total_stars": 36274
   },
   {
     "owner": "CloakHQ",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36183
+    "total_stars": 36226
+  },
+  {
+    "owner": "binwiederhier",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 36220
+  },
+  {
+    "owner": "ryanhanwu",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 36207
   },
   {
     "owner": "carbon-app",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36162
+    "total_stars": 36161
   },
   {
     "owner": "refinedev",
     "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 36157
+  },
+  {
+    "owner": "kovidgoyal",
+    "owner_type": "User",
     "repository_count": 1,
     "total_stars": 36156
   },
@@ -5049,13 +5055,7 @@
     "owner": "alan2207",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36146
-  },
-  {
-    "owner": "kovidgoyal",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 36142
+    "total_stars": 36149
   },
   {
     "owner": "geekxh",
@@ -5067,13 +5067,13 @@
     "owner": "qdrant",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 36091
+    "total_stars": 36105
   },
   {
     "owner": "raysan5",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 36031
+    "total_stars": 36045
   },
   {
     "owner": "lerna",
@@ -5085,19 +5085,19 @@
     "owner": "awesome-foss",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 35981
+    "total_stars": 35990
   },
   {
     "owner": "kuchin",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35878
+    "total_stars": 35879
   },
   {
     "owner": "lissy93",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35860
+    "total_stars": 35868
   },
   {
     "owner": "XingangPan",
@@ -5109,37 +5109,43 @@
     "owner": "aristocratos",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35781
+    "total_stars": 35794
   },
   {
     "owner": "lbjlaq",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35758
+    "total_stars": 35769
   },
   {
     "owner": "jondot",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35719
+    "total_stars": 35718
   },
   {
     "owner": "koajs",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 35670
+    "total_stars": 35675
   },
   {
     "owner": "ocrmypdf",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 35580
+    "total_stars": 35582
   },
   {
     "owner": "geekcomputers",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35550
+    "total_stars": 35552
+  },
+  {
+    "owner": "walidboulanouar",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 35426
   },
   {
     "owner": "alvarotrigo",
@@ -5148,16 +5154,16 @@
     "total_stars": 35336
   },
   {
-    "owner": "fxsjy",
-    "owner_type": "User",
-    "repository_count": 1,
-    "total_stars": 35274
-  },
-  {
     "owner": "derailed",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35273
+    "total_stars": 35293
+  },
+  {
+    "owner": "fxsjy",
+    "owner_type": "User",
+    "repository_count": 1,
+    "total_stars": 35272
   },
   {
     "owner": "sahat",
@@ -5169,25 +5175,31 @@
     "owner": "nothings",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35247
+    "total_stars": 35257
   },
   {
     "owner": "hiddify",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 35215
+    "total_stars": 35251
   },
   {
     "owner": "davila7",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35127
+    "total_stars": 35139
   },
   {
     "owner": "backstage",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 35088
+    "total_stars": 35095
+  },
+  {
+    "owner": "NginxProxyManager",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 35082
   },
   {
     "owner": "netty",
@@ -5196,52 +5208,52 @@
     "total_stars": 35078
   },
   {
-    "owner": "NginxProxyManager",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 35074
-  },
-  {
     "owner": "MonitorControl",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 35056
+    "total_stars": 35060
   },
   {
     "owner": "sorrycc",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35030
+    "total_stars": 35031
   },
   {
     "owner": "waydabber",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 35012
+    "total_stars": 35022
   },
   {
     "owner": "bumptech",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 34992
+    "total_stars": 34991
   },
   {
     "owner": "unknwon",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 34970
+    "total_stars": 34968
   },
   {
     "owner": "balena-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 34939
+    "total_stars": 34950
   },
   {
     "owner": "iOfficeAI",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 34933
+    "total_stars": 34949
+  },
+  {
+    "owner": "Fincept-Corporation",
+    "owner_type": "Organization",
+    "repository_count": 1,
+    "total_stars": 34904
   },
   {
     "owner": "qishibo",
@@ -5250,39 +5262,33 @@
     "total_stars": 34885
   },
   {
-    "owner": "Fincept-Corporation",
-    "owner_type": "Organization",
-    "repository_count": 1,
-    "total_stars": 34874
-  },
-  {
     "owner": "v2fly",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 34862
+    "total_stars": 34867
   },
   {
     "owner": "Twigpine",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 34835
+    "total_stars": 34847
   },
   {
     "owner": "78",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 34814
+    "total_stars": 34846
   },
   {
     "owner": "zarazhangrui",
     "owner_type": "User",
     "repository_count": 1,
-    "total_stars": 34768
+    "total_stars": 34810
   },
   {
     "owner": "k3s-io",
     "owner_type": "Organization",
     "repository_count": 1,
-    "total_stars": 34744
+    "total_stars": 34750
   }
 ]
